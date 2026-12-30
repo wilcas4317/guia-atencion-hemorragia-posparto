@@ -29,7 +29,7 @@ Se excluyen la hemorragia posparto secundaria, que ocurre después de las primer
 - **Índice de choque.** Cociente entre la frecuencia del pulso y la presión arterial sistólica. Es anormal cuando supera 1, es decir, cuando el pulso es mayor que la presión sistólica (OMS, FIGO e ICM, 2025)† [p. 40].
 - **Paquete de tratamiento de primera respuesta.** Conjunto de intervenciones que se inician de forma rápida y simultánea: masaje uterino, uterotónico, ácido tranexámico, líquidos intravenosos, examen del tracto genital y escalamiento de la atención (OMS, FIGO e ICM, 2025)† [p. 46].
 - **Tercer periodo del parto.** Intervalo entre el nacimiento del bebé y la expulsión completa de la placenta (OMS, FIGO e ICM, 2025)† [p. 1].
-- **Morbilidad materna extrema.** Complicación grave durante el embarazo, el parto o los 42 días siguientes a su terminación, que pone en riesgo la vida de la mujer, pero a la que ella sobrevive (Secretaría de Salud de Boyacá, 2026)† [p. 21].
+- **Morbilidad materna extrema.** Complicación grave durante el embarazo, el parto o los 42 días siguientes a su terminación, que pone en riesgo la vida de la mujer, pero a la que ella sobrevive (Secretaría de Salud de Boyacá, 2026)† [p. 20].
 
 ### 3.2 ABREVIATURAS
 
@@ -55,11 +55,13 @@ Durante décadas la HPP se definió por una pérdida de 500 mL o más. La guía 
 
 **Colombia.** La razón de mortalidad materna en los primeros 42 días descendió hasta 45,6 por cada 100 000 nacidos vivos en 2024. En contraste, la razón de morbilidad materna extrema aumentó de 22,9 por cada 1000 nacidos vivos en 2015 a 72,6 en 2024 (Ministerio de Salud y Protección Social, 2025)† [pp. 25-26], año en el que se notificaron 33 181 casos [p. 15]. Con corte a la semana epidemiológica 22 de 2025, la hemorragia obstétrica era la principal causa directa de muerte materna, con 21,3 % de los casos (Instituto Nacional de Salud [INS], 2025)† [p. por verificar].
 
-**Boyacá.** Con corte a la semana epidemiológica 33 de 2026, el departamento acumulaba 541 casos de morbilidad materna extrema en residentes, con una razón preliminar de 84,1 por cada 1000 nacidos vivos [p. 21], y una razón preliminar de mortalidad materna de 31,6 por cada 100 000 nacidos vivos [p. 20] (Secretaría de Salud de Boyacá, 2026)†. Las instituciones del departamento notificaron 574 casos; la hemorragia obstétrica fue la segunda causa, con 205 (35,7 %), después de los trastornos hipertensivos, con 281 (49,0 %) [p. 22].
+**Boyacá.** Con corte a la semana epidemiológica 40 de 2026, el departamento acumulaba 654 casos de morbilidad materna extrema en residentes, con una razón preliminar de 84,5 por cada 1000 nacidos vivos [p. 20]. La hemorragia obstétrica fue la segunda causa, con 237 casos (36,2 %) y una razón de 30,2 por cada 1000 nacidos vivos, después de los trastornos hipertensivos, con 303 (46,3 %); el boletín advierte que es la causa que más ha aumentado con el paso de las semanas [p. 22]. En el mismo periodo se registraron dos muertes maternas, con una razón preliminar de 25,7 por cada 100 000 nacidos vivos [p. 18] (Secretaría de Salud de Boyacá, 2026)†.
 
-**Tunja.** En el mismo corte, las tres instituciones identificadas con sede en Tunja notificaron 298 casos, más de la mitad del total departamental. En ellas la hemorragia obstétrica fue la primera causa, con 131 casos (44,0 %), frente a 106 de trastornos hipertensivos (35,6 %) (Secretaría de Salud de Boyacá, 2026)† [p. 22]. Estas cifras corresponden al lugar de notificación y no al de residencia, de modo que incluyen mujeres remitidas desde otros municipios. La categoría «hemorragia obstétrica» de la vigilancia reúne la hemorragia del embarazo, del parto y del posparto. Los porcentajes de Boyacá y Tunja son cálculo propio a partir de la tabla de la fuente.
+**Tunja.** En el mismo corte, las tres instituciones identificadas con sede en Tunja notificaron 358 casos, cerca de la mitad de los 709 informados por las instituciones del departamento. En ellas la hemorragia obstétrica fue la primera causa, con 153 casos (42,7 %), frente a 131 de trastornos hipertensivos (36,6 %) (Secretaría de Salud de Boyacá, 2026)† [p. 22]. Estas cifras corresponden al lugar de notificación y no al de residencia, de modo que incluyen mujeres remitidas desde otros municipios.
 
-La hemorragia obstétrica es, por tanto, una de las dos primeras causas de morbilidad materna extrema en el departamento. Esto justifica adoptar una guía actualizada, aplicable desde el control prenatal hasta la remisión, que unifique la conducta del personal asistencial.
+**Hospital Regional Valle de Tenza.** En el mismo corte, el hospital notificó 15 casos de morbilidad materna extrema: 8 en la sede Guateque y 7 en la sede Garagoa. La hemorragia obstétrica fue la primera causa, con 8 casos (53,3 %), 4 en cada sede; le siguieron los trastornos hipertensivos, con 5 (33,3 %), y las complicaciones del aborto, con 2 (13,3 %) (Secretaría de Salud de Boyacá, 2026)† [p. 22]. En el segundo y el tercer trimestre de 2026 egresaron 107 mujeres con diagnóstico de parto, 81 por vía vaginal y 26 por cesárea, y se codificó un egreso por hemorragia posparto inmediata (CIE-10 O72.1) (Hospital Regional Valle de Tenza E.S.E., 2026). Por el número reducido de casos, estos porcentajes deben interpretarse con cautela.
+
+La categoría «hemorragia obstétrica» de la vigilancia reúne la hemorragia del embarazo, del parto y del posparto. Los porcentajes de Tunja y del hospital son cálculo propio a partir de la tabla de la fuente. En conjunto, la hemorragia obstétrica es la segunda causa de morbilidad materna extrema en el departamento y la primera entre los casos que notificó el hospital. Esto justifica adoptar una guía actualizada, aplicable desde el control prenatal hasta la remisión, que unifique la conducta del personal asistencial.
 
 ## 5. METODOLOGÍA DE ADOPCIÓN
 
@@ -379,6 +381,8 @@ Cresswell, J. A., Alexander, M., Chong, M. Y. C., Link, H. M., Pejchinovska, M.,
 
 Hospital Regional Valle de Tenza E.S.E. (2025). *Manual para la adopción e implementación de guías de práctica clínica* (MN-GEC-01, versión 1).
 
+Hospital Regional Valle de Tenza E.S.E. (2026). *Consolidado de morbilidad, segundo y tercer trimestre de 2026* [Documento interno].
+
 Instituto Nacional de Salud. (2025). *Boletín Epidemiológico Semanal: semana epidemiológica 22 de 2025*. <https://www.ins.gov.co/BibliotecaDigital/2025-boletin-epidemiologico-semana-22.pdf> †
 
 Ministerio de Salud y Protección Social. (2025). *Trayectorias de la morbilidad y mortalidad materna en Colombia, 2015-2024*. <https://minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/ED/PSP/trayectoria-morbilidad-mortalidad-materna-colombia-2015-2024.pdf> †
@@ -393,7 +397,7 @@ Representantes del Grupo Desarrollador de la Guía, Universidad Nacional de Colo
 
 Robinson, D., Basso, M., Chan, C., Duckitt, K., & Lett, R. (2022). Guideline No. 431: Postpartum hemorrhage and hemorrhagic shock. *Journal of Obstetrics and Gynaecology Canada, 44*(12), 1293-1310.e1. <https://doi.org/10.1016/j.jogc.2022.10.002>
 
-Secretaría de Salud de Boyacá. (2026). *Boletín Epidemiológico de Boyacá: semana epidemiológica 33, del 16 al 22 de agosto de 2026*. <https://www.boyaca.gov.co/secretariasalud/wp-content/uploads/sites/67/2026/09/BES_33_2026.pdf> †
+Secretaría de Salud de Boyacá. (2026). *Boletín Epidemiológico de Boyacá: semana epidemiológica 40, del 4 al 10 de octubre de 2026*. <https://www.boyaca.gov.co/wp-content/uploads/2026/10/BES_40_2026.pdf> †
 
 Secretaría Distrital de Salud de Bogotá. (2014). *Guía de hemorragia posparto. Código Rojo*. <https://www.saludcapital.gov.co/dds/publicaciones/guia%20maternidad-codigo%20rojo_7a.pdf>
 
