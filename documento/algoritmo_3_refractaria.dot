@@ -1,0 +1,47 @@
+// Figura 3. Tratamiento de la hemorragia posparto refractaria. Los numerales remiten al apartado 6 de la guía.
+// layout=neato con posiciones fijas (pos="x,y!", en pulgadas) para que las flechas queden rectas y sin cruces.
+digraph refractaria {
+  graph [layout=neato, splines=ortho, pad=0.08, fontname="Arial", forcelabels=true];
+  node  [fontname="Arial", fontsize=12, style="filled", penwidth=1.2, margin="0.14,0.08"];
+  edge  [fontname="Arial", fontsize=12, color="#808080", fontcolor="#404040", arrowsize=0.8, penwidth=1.3];
+
+  inicio [pos="4.2,-0.20!", shape=oval, margin="0.02,0.01", fillcolor="#1F4E79", fontcolor="white", color="#1F4E79", label="El sangrado continúa después de la primera respuesta (Figura 2)"];
+  escalar [pos="4.2,-1.72!", shape=plain, style="", label=<
+    <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="4" CELLPADDING="6">
+      <TR><TD COLSPAN="3" COLOR="#C55A11" BGCOLOR="#FBE4D5"><B>Escalar de inmediato: llamar al profesional de mayor experiencia<BR/>y preparar a la vez cirugía, hemocomponentes y remisión</B> (ver 6.3.6 y 6.5.2)</TD></TR>
+      <TR>
+        <TD COLOR="#BF9000" BGCOLOR="#FFF2CC"><B>Medicamentos</B><BR/>Uterotónico de segunda línea:<BR/>ergometrina IV, oxitocina-ergometrina<BR/>o misoprostol 800 μg sublingual.<BR/>Segunda dosis de ácido tranexámico,<BR/>1 g IV, si el sangrado sigue a los 30<BR/>minutos (ver 6.3.2, 6.3.4 y Tabla 5)</TD>
+        <TD COLOR="#BF9000" BGCOLOR="#FFF2CC"><B>Hemocomponentes</B><BR/>Decidir por el cuadro clínico, no solo<BR/>por la hemoglobina, sobre todo si la<BR/>pérdida es ≥ 1000 mL, continúa y los<BR/>signos vitales son inestables<BR/>(ver 6.3.18 y Tabla 6)</TD>
+        <TD COLOR="#BF9000" BGCOLOR="#FFF2CC"><B>Medidas temporales</B><BR/>Traje antichoque no neumático.<BR/>En atonía tras parto vaginal:<BR/>compresión uterina bimanual o<BR/>compresión aórtica externa<BR/>(ver 6.3.10 a 6.3.12)</TD>
+      </TR>
+    </TABLE>>];
+  d0 [pos="3.85,-3.50!", shape=diamond, fillcolor="#DEEAF6", color="#5B9BD5", margin="0.01,0.01", label="¿Cede el\nsangrado?"];
+  soporte1 [pos="7.2,-3.50!", shape=oval, margin="0.02,0.01", fillcolor="#1F4E79", fontcolor="white", color="#1F4E79", label="Vigilancia estrecha y\ncuidado de soporte\n(ver 6.4)"];
+  d1 [pos="3.85,-4.87!", shape=diamond, fillcolor="#DEEAF6", color="#5B9BD5", margin="0.01,0.01", label="¿Hay cirugía y\nhemocomponentes\nde inmediato?\n(ver 6.3.13)"];
+  remitir [pos="7.2,-4.87!", shape=box, fillcolor="#FBE4D5", color="#C55A11", label=<<B>Remitir sin demora</B><BR/>Mantener las medidas<BR/>temporales, avisar a la<BR/>institución receptora y trasladar<BR/>con personal que continúe la<BR/>atención (ver 6.3.12 y 6.5.2)>];
+  mayor [pos="7.2,-6.10!", shape=oval, margin="0.04,0.01", fillcolor="#1F4E79", fontcolor="white", color="#1F4E79", label="Institución de\nmayor nivel"];
+  d2 [pos="3.85,-6.72!", shape=diamond, fillcolor="#DEEAF6", color="#5B9BD5", margin="0.01,0.01", label="¿Atonía tras parto\nvaginal y condiciones\npara usar el balón?\n(ver 6.3.13)"];
+  balon [pos="0.85,-6.72!", shape=box, fillcolor="#FFF2CC", color="#BF9000", label=<<B>Taponamiento<BR/>uterino con balón</B><BR/>(ver 6.3.13)>];
+  d3 [pos="0.85,-8.32!", shape=diamond, fillcolor="#DEEAF6", color="#5B9BD5", margin="0.01,0.01", label="¿Cede el\nsangrado?\n(ver 6.3.16)"];
+  cirugia [pos="3.85,-8.32!", shape=box, fillcolor="#FBE4D5", color="#C55A11", label=<<B>Cirugía escalonada</B><BR/>1. Suturas de compresión<BR ALIGN="LEFT"/>2. Ligadura de vasos<BR ALIGN="LEFT"/>3. Histerectomía<BR ALIGN="LEFT"/>(ver 6.3.16)<BR/>>];
+  soporte2 [pos="7.2,-8.32!", shape=oval, margin="0.02,0.01", fillcolor="#1F4E79", fontcolor="white", color="#1F4E79", label="Vigilancia estrecha y\ncuidado de soporte\n(ver 6.4)"];
+
+  // puntos de giro de las flechas en ángulo recto
+  node [shape=point, width=0.018, penwidth=0, color="#808080", fillcolor="#808080", label=""];
+  g1 [pos="0.85,-9.22!"]; g2 [pos="7.2,-9.22!"];
+
+  inicio -> escalar -> d0;
+  d0 -> soporte1 [xlabel="Sí"];
+  d0 -> d1 [xlabel="No   "];
+  d1 -> remitir [xlabel="No"];
+  d1 -> d2 [xlabel="Sí   "];
+  remitir -> mayor;
+  d2 -> balon [xlabel="Sí"];
+  d2 -> cirugia [xlabel="No   "];
+  balon -> d3;
+  d3 -> cirugia [xlabel="No"];
+  d3 -> g1 [xlabel="   Sí", dir=none];
+  g1 -> g2 [dir=none];
+  g2 -> soporte2;
+  cirugia -> soporte2;
+}

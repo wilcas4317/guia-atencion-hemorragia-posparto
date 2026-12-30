@@ -238,6 +238,8 @@ Cada recomendación conserva el sentido, las dosis y las condiciones del origina
 
 **6.1.19.** No se recomienda el pinzamiento temprano del cordón (menos de 1 minuto después del nacimiento), a menos que el recién nacido presente asfixia y deba trasladarse de inmediato para reanimación. (R19. No recomendada. Revalidada) [p. 36]
 
+*Precisión de la guía:* el pinzamiento tardío, entre 1 y 3 minutos, debe hacerse mientras se presta el cuidado esencial del recién nacido. Aplica por igual al parto vaginal y a la cesárea [p. 36].
+
 **6.1.20.** No se recomienda el masaje uterino sostenido para prevenir la HPP en mujeres que recibieron oxitocina profiláctica. (R20. No recomendada. Revalidada) [p. 37]
 
 ### 6.2 Diagnóstico
@@ -248,12 +250,16 @@ Cada recomendación conserva el sentido, las dosis y las condiciones del origina
 
 *Precisiones de la guía:*
 
+- Durante las primeras 24 horas deben vigilarse los signos clínicos de sangrado visible u oculto [p. 40].
 - Estos criterios orientan el inicio del tratamiento de primera respuesta y la decisión de remitir. No son un criterio absoluto para iniciar terapias avanzadas o cirugía [p. 40].
 - La evidencia proviene sobre todo de partos vaginales institucionales. En la cesárea, los cambios en los signos clínicos pueden deberse a la anestesia, pero la mayor pérdida de sangre asociada a esta cirugía no debe considerarse normal [p. 40].
 
 **6.2.3.** Se recomienda evaluar el tono uterino por palpación abdominal en el posparto de todas las mujeres, para identificar tempranamente la atonía uterina. (R23. Recomendada. Revalidada) [p. 41]
 
-*Precisión de la guía:* la evaluación debe ser regular durante la primera hora, idealmente cada 15 minutos, y extenderse por lo general durante las primeras 1 a 2 horas. Un útero blando en cualquier momento obliga a examinar y actuar [p. 41].
+*Precisiones de la guía:*
+
+- La evaluación debe ser regular durante la primera hora, idealmente cada 15 minutos, y extenderse por lo general durante las primeras 1 a 2 horas. Un útero blando en cualquier momento obliga a examinar y actuar [p. 41].
+- El masaje uterino no se recomienda como prevención rutinaria, pero es una respuesta de primera línea cuando esta evaluación identifica atonía [p. 41].
 
 ### 6.3 Tratamiento
 
@@ -277,6 +283,8 @@ Cada recomendación conserva el sentido, las dosis y las condiciones del origina
 
 **6.3.3.** Se recomienda el masaje uterino para el tratamiento de la HPP. (R26. Recomendada. Revalidada) [p. 44]
 
+*Precisión de la guía:* el masaje suele mantenerse hasta que cese el sangrado o el útero se contraiga [p. 44].
+
 **6.3.4.** Se recomienda el uso temprano de ácido tranexámico intravenoso (en las 3 horas siguientes al nacimiento), además de la atención estándar, en mujeres con HPP después de un parto vaginal o una cesárea. (R27. Recomendada. Editada) [p. 44]
 
 *Precisiones de la guía:*
@@ -294,7 +302,8 @@ Cada recomendación conserva el sentido, las dosis y las condiciones del origina
 *Precisiones de la guía:*
 
 - Todas las intervenciones del paquete deben iniciarse idealmente en los primeros 15 minutos después del diagnóstico. Si no se dispone de todas, deben iniciarse las disponibles [p. 46].
-- El examen del tracto genital incluye buscar desgarros o hematomas en vagina, periné y cérvix, evaluar la contracción uterina y revisar la placenta y las membranas [p. 46].
+- El examen del tracto genital incluye buscar desgarros o hematomas en vagina, periné y cérvix, evaluar la contracción uterina y revisar la placenta y las membranas [p. 46]. Su propósito es identificar el origen del sangrado y detenerlo, o escalar sin demora si se requiere atención avanzada [p. 41].
+- El paquete se aplica a todas las mujeres con HPP, sin importar la causa, incluida la placenta retenida [p. 47].
 - Si el sangrado persiste después de todas las intervenciones del paquete, es fundamental escalar pronto a una institución de mayor nivel o a un profesional de mayor experiencia [p. 46].
 - La OMS también recomienda cada intervención del paquete para las mujeres con cesárea, aunque la evidencia del paquete completo proviene en su mayoría de partos vaginales [p. 46].
 
@@ -350,9 +359,11 @@ Cada recomendación conserva el sentido, las dosis y las condiciones del origina
 *Precisiones de la guía:*
 
 - La transfusión se decide según el cuadro clínico, sobre todo si los signos vitales son inestables y la pérdida es significativa (≥ 1000 mL) y continúa. No debe basarse solo en la hemoglobina, que puede ser normal en la hemorragia aguda [p. 56].
-- Las metas y dosis por hemocomponente se presentan en la Tabla 5.
+- Las metas y dosis por hemocomponente se presentan en la Tabla 6.
 
 ### 6.4 Cuidado de soporte después de la hemorragia
+
+Una vez controlado el sangrado, la mujer requiere vigilancia estrecha de la pérdida de sangre, los signos vitales, el balance de líquidos y el tono uterino. También deben buscarse la anemia, la infección y las alteraciones de la presión arterial [p. 57].
 
 **6.4.1.** Puede ofrecerse suplementación oral con hierro, solo o combinado con ácido fólico, a las mujeres en posparto durante 6 a 12 semanas después del nacimiento, para reducir el riesgo de anemia en entornos donde la anemia gestacional es un problema de salud pública. (R42. Recomendada en contextos específicos. Revalidada) [p. 58]
 
@@ -366,7 +377,7 @@ Cada recomendación conserva el sentido, las dosis y las condiciones del origina
 
 **6.5.2.** Se recomienda que las instituciones de salud usen protocolos formales para remitir a las mujeres a un nivel de atención superior. (R45. Recomendada en contextos específicos. Revalidada) [p. 62]
 
-*Precisión de la guía:* los protocolos deben definir cuándo escalar, quién inicia la remisión, qué medidas de estabilización se aplican antes del traslado y qué comunicación debe haber entre las instituciones que remiten y reciben [p. 62].
+*Precisión de la guía:* los protocolos deben definir cuándo escalar, quién inicia la remisión, qué medidas de estabilización se aplican antes del traslado y qué comunicación debe haber entre las instituciones que remiten y reciben. También deben incluir el transporte y el personal de salud que continúe la atención de la mujer durante el traslado [p. 62].
 
 **6.5.3.** Se recomienda el uso de simulaciones del tratamiento de la HPP en los programas de formación previa y durante el servicio. (R46. Recomendada en contextos específicos. Revalidada) [p. 62]
 
@@ -406,23 +417,56 @@ Secretaría Distrital de Salud de Bogotá. (2014). *Guía de hemorragia posparto
 
 ## 8. ANEXOS
 
-**Figura 1a**
-
-*Algoritmo de prevención, diagnóstico y primera respuesta de la hemorragia posparto en el HRVT*
-
-![](algoritmo_1a.png){width=16cm}
-
-*Nota.* Elaboración propia a partir de OMS, FIGO e ICM (2025). Los numerales remiten al apartado 6. Signo hemodinámico anormal: pulso > 100 lpm, índice de choque > 1, presión sistólica < 100 mmHg o diastólica < 60 mmHg. Convenciones: óvalo azul, inicio y fin; rombo, decisión; verde, paso operativo; rojo, ruta crítica.
-
-**Figura 1b**
-
-*Algoritmo de manejo de la hemorragia posparto refractaria en el HRVT*
-
-![](algoritmo_1b.png){width=16cm}
-
-*Nota.* Elaboración propia a partir de OMS, FIGO e ICM (2025). Los numerales remiten al apartado 6. Convenciones: óvalo azul, inicio y fin; rombo, decisión; verde, paso operativo; ámbar, acción alterna; rojo, ruta crítica.
+La Tabla 3 resume la prevención; las Figuras 1 a 3, el diagnóstico y el tratamiento.
 
 **Tabla 3**
+
+*Medidas para prevenir la hemorragia posparto*
+
+| Momento | Medida | Cómo se aplica | Numeral |
+| --- | --- | --- | --- |
+| **Control prenatal** | Buscar anemia | Hemograma completo; si no está disponible, hemoglobinómetro. Umbral de hemoglobina: 110 g/L (105 g/L en el segundo trimestre). | 6.1.1, 6.1.2 |
+| **Control prenatal** | Hierro y ácido fólico diarios | Vía oral: 30 mg a 60 mg de hierro elemental y 400 μg de ácido fólico. Con anemia: 120 mg de hierro hasta normalizar la hemoglobina. | 6.1.2 |
+| **Control prenatal** | Hierro y ácido fólico semanales | Vía oral: 120 mg de hierro elemental y 2800 μg de ácido fólico, si el hierro diario no es aceptable por sus efectos secundarios, y en poblaciones con prevalencia de anemia en gestantes menor de 20 %. | 6.1.3 |
+| **Control prenatal** | Hierro intravenoso | Anemia ferropénica confirmada, desde el segundo trimestre, si el hierro oral no puede usarse o no se tolera, o si debe corregirse rápido. Vigilar anafilaxia durante la infusión y al menos 30 minutos después. | 6.1.4 |
+| **Trabajo de parto** | Reducir el trauma perineal | Masaje perineal, compresas tibias o protección manual del periné, según la preferencia de la mujer. | 6.1.5 |
+| **Después del nacimiento** | Un solo uterotónico, en el primer minuto | De elección: oxitocina, 10 UI IM o IV. Parto vaginal con acceso venoso: IV, diluida, en 1 a 2 minutos. Cesárea: considerar dividirla entre un bolo IV pequeño y una infusión. No inyectar rápido. | 6.1.7, 6.1.8, 6.1.10 |
+| **Después del nacimiento** | Si no se garantiza la cadena de frío | Carbetocina termoestable, 100 μg IM o IV. Si no hay: misoprostol, 400 μg o 600 μg vía oral. | 6.1.7, 6.1.11 |
+| **Después del nacimiento** | Si no hay personal calificado | Misoprostol, 400 μg o 600 μg vía oral, por agentes comunitarios entrenados; o entrega prenatal para autoadministración, solo con vigilancia y evaluación. | 6.1.12, 6.1.13 |
+| **Después del nacimiento** | Pinzamiento tardío del cordón | Entre 1 y 3 minutos, también en la cesárea. Antes de 1 minuto, solo si hay asfixia y el recién nacido debe trasladarse de inmediato para reanimación. | 6.1.19 |
+| **Después del nacimiento** | Extracción de la placenta | Parto vaginal: tracción controlada del cordón, solo por personal calificado y si el profesional y la mujer consideran importante una pequeña reducción del sangrado y del tiempo. Cesárea: tracción del cordón. | 6.1.16 a 6.1.18 |
+| **No recomendado para prevenir** | Episiotomía de rutina | En el parto vaginal espontáneo. | 6.1.6 |
+| **No recomendado para prevenir** | Otros uterotónicos | Ergometrina o metilergometrina, oxitocina con ergometrina, y prostaglandinas inyectables. Son segunda línea en el tratamiento (ver 6.3.2). | 6.1.9 |
+| **No recomendado para prevenir** | Ácido tranexámico | Ni en el parto vaginal ni en la cesárea. Se usa en el tratamiento (ver 6.3.4). | 6.1.14, 6.1.15 |
+| **No recomendado para prevenir** | Masaje uterino sostenido | En mujeres que recibieron oxitocina profiláctica. | 6.1.20 |
+
+*Nota.* Resumen de los numerales 6.1.1 a 6.1.20, donde están el texto completo y la página de la guía. Elaboración propia a partir de OMS, FIGO e ICM (2025).
+
+**Figura 1**
+
+*Algoritmo de diagnóstico de la hemorragia posparto en el HRVT*
+
+![](algoritmo_1_diagnostico.png){width=16cm}
+
+*Nota.* Elaboración propia a partir de OMS, FIGO e ICM (2025). Los numerales remiten al apartado 6. Índice de choque: pulso dividido por la presión sistólica. Los criterios son los mismos en la cesárea; allí la anestesia puede alterar los signos, pero la mayor pérdida de sangre no debe considerarse normal (ver 6.2.2). Convenciones: óvalo azul, inicio y fin; rombo, decisión; verde, paso operativo; rojo, ruta crítica.
+
+**Figura 2**
+
+*Algoritmo de primera respuesta a la hemorragia posparto en el HRVT*
+
+![](algoritmo_2_primera_respuesta.png){width=16cm}
+
+*Nota.* Elaboración propia a partir de OMS, FIGO e ICM (2025). Los numerales remiten al apartado 6; las dosis completas están en la Tabla 5. Las 4 T son tono, trauma, tejido y trombina (ver apartado 4). Convenciones: óvalo azul, inicio y fin; rombo, decisión; verde, paso operativo; ámbar, acción alterna; rojo, ruta crítica.
+
+**Figura 3**
+
+*Algoritmo de tratamiento de la hemorragia posparto refractaria en el HRVT*
+
+![](algoritmo_3_refractaria.png){width=16cm}
+
+*Nota.* Elaboración propia a partir de OMS, FIGO e ICM (2025). Los numerales remiten al apartado 6. No se recomienda el empaquetamiento uterino con gasa (ver 6.3.14). La embolización de la arteria uterina es una opción donde haya radiología intervencionista permanente (ver 6.3.15). Convenciones: óvalo azul, inicio y fin; rombo, decisión; ámbar, acción alterna; rojo, ruta crítica.
+
+**Tabla 4**
 
 *Criterios para diagnosticar la hemorragia posparto e iniciar el tratamiento*
 
@@ -433,24 +477,21 @@ Secretaría Distrital de Salud de Bogotá. (2014). *Guía de hemorragia posparto
 
 *Nota.* Se aplica el criterio que ocurra primero en las 24 horas siguientes al nacimiento. Tomado de OMS, FIGO e ICM (2025) [p. 39]; traducción institucional.
 
-**Tabla 4**
-
-*Medicamentos para la prevención y el tratamiento de la hemorragia posparto*
-
-| Medicamento | Indicación | Dosis y administración | Página |
-| --- | --- | --- | --- |
-| Oxitocina | Prevención | 10 UI IM o IV en el primer minuto después del nacimiento. Por vía IV: diluida y lenta, en 1 a 2 minutos. En cesárea: considerar dividir la dosis entre un bolo pequeño y una infusión. | 20, 23 |
-| Carbetocina | Prevención | 100 μg IM o IV | 21 |
-| Misoprostol | Prevención | 400 μg o 600 μg vía oral | 22 |
-| Oxitocina | Tratamiento, primera línea | 10 UI IV diluidas, en bolo lento de 1 a 2 minutos o en infusión de 5 a 10 minutos. Mantenimiento: 10 a 20 UI en cristaloides durante 4 horas, según respuesta. | 42 |
-| Ácido tranexámico | Tratamiento, primeras 3 horas | 1 g IV en 10 minutos. Segunda dosis de 1 g si el sangrado continúa a los 30 minutos o reaparece en 24 horas. | 44 |
-| Misoprostol | Tratamiento, segunda línea | 800 μg vía sublingual | 43 |
-| Ergometrina | Tratamiento, segunda línea | Vía IV. La guía no especifica la dosis de tratamiento. Evitar con placenta retenida. | 43, 47 |
-| Amoxicilina y ácido clavulánico | Profilaxis en extracción manual de placenta | 1 g/200 mg IV, dosis única. Alternativas: ampicilina o cefalosporina de primera generación. | 48 |
-
-*Nota.* Debe evitarse la inyección intravenosa rápida de oxitocina. Tomado de OMS, FIGO e ICM (2025); traducción institucional.
-
 **Tabla 5**
+
+*Medicamentos para el tratamiento de la hemorragia posparto*
+
+| Medicamento | Uso | Dosis y administración | Página |
+| --- | --- | --- | --- |
+| Oxitocina | Primera línea | 10 UI IV diluidas, en bolo lento de 1 a 2 minutos o en infusión de 5 a 10 minutos. Mantenimiento, si se requiere: 10 a 20 UI en cristaloides durante 4 horas, según respuesta. Evitar la inyección IV rápida. | 42 |
+| Ácido tranexámico | Primera línea, en las 3 horas siguientes al nacimiento | 1 g IV en 10 minutos. Segunda dosis de 1 g si el sangrado continúa a los 30 minutos o reaparece en 24 horas. Evitar si hay una contraindicación clara, como un evento tromboembólico en el embarazo. | 44, 45 |
+| Misoprostol | Segunda línea | 800 μg vía sublingual. Administrarlo al mismo tiempo que la oxitocina no aporta beneficio adicional. | 43 |
+| Ergometrina, sola o combinada con oxitocina | Segunda línea | Ergometrina: vía IV. La guía no especifica la dosis de tratamiento. Evitar con placenta retenida. Aumenta el riesgo de hipertensión. | 24, 43, 47 |
+| Amoxicilina y ácido clavulánico | Profilaxis en la extracción manual de la placenta | 1 g/200 mg IV, dosis única. Alternativas: ampicilina o cefalosporina de primera generación. | 48 |
+
+*Nota.* Las dosis de prevención están en la Tabla 3. Tomado de OMS, FIGO e ICM (2025); traducción institucional.
+
+**Tabla 6**
 
 *Metas de transfusión en la hemorragia posparto*
 
@@ -463,7 +504,7 @@ Secretaría Distrital de Salud de Bogotá. (2014). *Guía de hemorragia posparto
 
 *Nota.* INR: índice internacional normalizado; TP: tiempo de protrombina; TPT: tiempo parcial de tromboplastina activada. Todos los componentes, si se dispone de ellos. Tomado de OMS, FIGO e ICM (2025) [pp. 56-57]; traducción institucional.
 
-**Tabla 6**
+**Tabla 7**
 
 *Indicadores propuestos por la guía para el seguimiento*
 
