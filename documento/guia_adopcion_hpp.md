@@ -98,7 +98,7 @@ Una vez hecha una selección inicial y aprobada la tamización primaria se proce
 Para valorar la calidad metodológica de las guías candidatas utilizamos AGREE II (Appraisal of Guidelines for Research and Evaluation), tal como exige nuestro Manual para la Adopción e Implementación de GPC.
 
 - El grupo evaluador está conformado por el evaluador 1, Dr. Yamid Amad Parra, médico general y coordinador médico; el evaluador 2, Enfermera Jefe Nancy Milena Tovar, enfermera epidemióloga; y el evaluador 3, Dr. William Ricardo Castañeda, médico epidemiólogo. La calificación comprende los 23 ítems del instrumento en sus seis dominios.
-- La calificación se apoyó en la aplicación «Calculadora AGREE II», que emplea un modelo de inteligencia artificial para proponer el puntaje de cada ítem con citas textuales de la guía. La aplicación registra la revisión y la aceptación de cada propuesta a nombre del evaluador. Las propuestas provienen de un mismo modelo y no reemplazan el juicio independiente de los evaluadores.
+- La calificación se apoyó en la aplicación «Calculadora AGREE II», que permite calificar a mano o a partir de los puntajes que propone un modelo de inteligencia artificial con citas textuales de la guía. En las seis primeras guías los tres evaluadores partieron de la propuesta automática. En la guía de la OMS, la FIGO y la ICM, los evaluadores 2 y 3 calificaron a mano y el evaluador 1 partió de la propuesta automática. La aplicación registra la revisión y la aceptación de cada propuesta a nombre del evaluador. Las propuestas provienen de un mismo modelo y no reemplazan el juicio independiente de los evaluadores.
 - Las puntuaciones definitivas se consignaron en la calculadora institucional de Excel. Los cambios frente a la aplicación en las guías de la OPS (2019), la Secretaría Distrital de Salud de Bogotá (2014) y la Revista Colombiana de Obstetricia y Ginecología (2013) constan en el Registro de modificaciones a la calificación AGREE II.
 - De acuerdo con el Manual, solo continúan las guías que alcanzan ≥ 60 % en los dominios 3 (Rigor metodológico) y 6 (Independencia editorial).
 
@@ -114,9 +114,11 @@ Para valorar la calidad metodológica de las guías candidatas utilizamos AGREE 
 | SFMU, SFAR y CNGOF (2022) | 41,0 % | 38,9 % | No | Rechazada: umbral y alcance |
 | Secretaría Distrital de Salud de Bogotá (2014) | 9,7 % | 2,8 % | Sí | Rechazada: umbral |
 | Universidad Nacional y CINETS (2013) | 38,2 % | 55,6 % | Sí | Rechazada: umbral y vigencia |
-| OMS, FIGO e ICM (2025) | [Pendiente] | [Pendiente] | Sí | Elegida por el grupo; en firme al cumplir el umbral |
+| OMS, FIGO e ICM (2025) | 75,0 % | 80,6 % | Sí | Seleccionada |
 
 *Fuente: Realización propia, a partir de la calculadora AGREE II institucional.*
+
+La guía de la OMS, la FIGO y la ICM fue la única que alcanzó el umbral. En los demás dominios obtuvo 75,9 % (dominio 1), 83,3 % (dominio 2), 92,6 % (dominio 4) y 70,8 % (dominio 5), con una calidad global de 6,3 sobre 7, y los tres evaluadores recomendaron su uso. No hubo empate que resolver.
 
 La aplicabilidad se juzgó según el tema y la población del alcance (numeral 2) y la posibilidad de implementar las recomendaciones en un segundo nivel de atención. La guía de la FIGO se limita a la medición objetiva del sangrado y no desarrolla el tratamiento. La guía francesa se dirige a emergencias obstétricas fuera del servicio de maternidad. Las guías de la OPS, la SOGC, la Secretaría Distrital de Salud de Bogotá y la Universidad Nacional abordan la prevención y el tratamiento de la HPP, por lo que son aplicables por su tema, pero no alcanzaron el umbral. La guía de la OMS, la FIGO y la ICM comprende desde el control prenatal hasta la organización de los servicios, está destinada a todos los entornos de atención [p. 2] y la evidencia que respalda su paquete de tratamiento proviene en su mayoría de instituciones de segundo nivel [p. 47].
 
@@ -129,7 +131,7 @@ Una vez identificadas las guías que cumplan con lo necesario, nuestro Manual de
 3. **Aplicabilidad institucional:** factibilidad de implementar las recomendaciones en los servicios de segundo nivel.
 4. En caso de puntajes iguales en los dominios 3 y 6 en dos guías, se procederá a resolver la diferencia enfrentando los demás dominios.
 
-Aplicando estos criterios, se seleccionó como guía principal la GPC de la OMS, la FIGO y la ICM (2025) por ser la más reciente, por reunir en un solo documento 51 recomendaciones de prevención, diagnóstico, tratamiento, soporte y organización de los servicios [p. ix], y por ser aplicable a los servicios del hospital y a sus centros adscritos. Su licencia permite reproducirla y traducirla sin fines comerciales, citando la fuente [p. ii]. [Pendiente: puntajes de los dominios 3 y 6, que deben ser iguales o superiores a 60 % para dejar en firme la selección.]
+Aplicando estos criterios, se seleccionó como guía principal la GPC de la OMS, la FIGO y la ICM (2025) por ser la única que alcanzó el umbral en los dominios 3 y 6, por su fecha de publicación (2025), por reunir en un solo documento 51 recomendaciones de prevención, diagnóstico, tratamiento, soporte y organización de los servicios [p. ix], y por ser aplicable a los servicios del hospital y a sus centros adscritos. Su licencia permite reproducirla y traducirla sin fines comerciales, citando la fuente [p. ii].
 
 ### 5.5 Nivel de evidencia
 

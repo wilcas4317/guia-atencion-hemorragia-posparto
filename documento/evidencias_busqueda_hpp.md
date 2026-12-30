@@ -15,6 +15,7 @@
 | ScienceDirect | 29-12-2026* | [Pendiente] | Guía francesa de urgencias obstétricas (2022) | www.sciencedirect.com/science/article/abs/pii/S2352556822001084 | 1 |
 | PubMed | 30-12-2026 | postpartum haemorrhage[Title] AND (guideline[Title] OR guidelines[Title] OR recommendations[Title]), desde 2022 | 8 registros | pubmed.ncbi.nlm.nih.gov | 1 (guía OMS, FIGO e ICM, 2025) |
 | IRIS de la OMS | 30-12-2026 | consolidated guidelines postpartum haemorrhage; 9789240115637; hemorragia puerperal directrices | Guía principal, anexos web y guía de implementación; sin versión en español | iris.who.int/handle/10665/382923 | 1 (la misma) |
+| IRIS de la OMS | 30-12-2026 | hemorragia puerperal directrices | Recomendaciones de la OMS para la prevención y el tratamiento de la hemorragia posparto (2012; versión en español, 2014) | iris.who.int/handle/10665/141472 | 1 |
 
 *Nota.* * Fecha en que el documento se incorporó a la carpeta institucional de trabajo; el grupo debe confirmar la fecha de búsqueda. La búsqueda en PubMed y en IRIS de la OMS se hizo con asistencia de inteligencia artificial.
 
@@ -32,6 +33,7 @@
 | SFMU, SFAR y CNGOF (2022) | Sí, fuera del servicio de maternidad | Sí | Continúa |
 | Secretaría Distrital de Salud de Bogotá (2014) | Sí | Sí | Continúa |
 | Universidad Nacional y CINETS (2013) | Sí | Sí | Continúa |
+| OMS (2012; versión en español, 2014) | Sí | Sí | Excluida: más de 10 años y reemplazada por la guía de 2025, que integra sus recomendaciones vigentes |
 | OMS, FIGO e ICM (2025) | Sí | Sí | Continúa |
 
 *Fuente: Realización propia.*
@@ -63,6 +65,6 @@
 | SFMU, SFAR y CNGOF (2022) | 41,0 % | 38,9 % | No | Rechazada: umbral y alcance |
 | Secretaría Distrital de Salud de Bogotá (2014) | 9,7 % | 2,8 % | Sí | Rechazada: umbral |
 | Universidad Nacional y CINETS (2013) | 38,2 % | 55,6 % | Sí | Rechazada: umbral y vigencia |
-| OMS, FIGO e ICM (2025) | [Pendiente] | [Pendiente] | Sí | Elegida por el grupo; en firme al cumplir el umbral |
+| OMS, FIGO e ICM (2025) | 75,0 % | 80,6 % | Sí | Seleccionada |
 
 *Fuente: Realización propia, a partir de la calculadora AGREE II institucional y del Registro de modificaciones a la calificación AGREE II.*
