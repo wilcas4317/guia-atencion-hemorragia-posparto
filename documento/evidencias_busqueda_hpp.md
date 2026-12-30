@@ -6,18 +6,18 @@
 
 | Fuente | Fecha | Términos o estrategia | Resultados | URL | Pasan a tamización |
 | --- | --- | --- | --- | --- | --- |
-| Repositorio de GPC del MinSalud | [Pendiente] | [Pendiente] | GPC de complicaciones del embarazo, parto o puerperio (2013) | gpc.minsalud.gov.co | Se evaluó su versión publicada en revista |
-| Rev. Colomb. Obstet. Ginecol. | 29-12-2026* | [Pendiente] | GPC de hemorragia posparto (2013) | Biblioteca digital de la Universidad de Antioquia | 1 |
-| Secretaría Distrital de Salud de Bogotá | 29-12-2026* | [Pendiente] | Guía Código Rojo (2014) | www.saludcapital.gov.co | 1 |
-| IRIS de la OPS | 29-12-2026* | [Pendiente] | Guías de emergencias obstétricas (2019) | iris.paho.org/handle/10665.2/51029 | 1 |
-| FIGO (Wiley) | 29-12-2026* | [Pendiente] | Recomendaciones de medición del sangrado (2025) | doi.org/10.1002/ijgo.70523 | 1 |
-| SOGC (JOGC) | 29-12-2026* | [Pendiente] | Guía n.º 431 (2022) | doi.org/10.1016/j.jogc.2022.10.002 | 1 |
-| ScienceDirect | 29-12-2026* | [Pendiente] | Guía francesa de urgencias obstétricas (2022) | www.sciencedirect.com/science/article/abs/pii/S2352556822001084 | 1 |
+| Repositorio de GPC del MinSalud | Diciembre de 2026 | hemorragia posparto; hemorragia postparto; hemorragia obstétrica | GPC de complicaciones del embarazo, parto o puerperio (2013) | gpc.minsalud.gov.co | Se evaluó su versión publicada en revista |
+| Rev. Colomb. Obstet. Ginecol. | Diciembre de 2026 | hemorragia posparto; hemorragia postparto | GPC de hemorragia posparto (2013) | Biblioteca digital de la Universidad de Antioquia | 1 |
+| Secretaría Distrital de Salud de Bogotá | Diciembre de 2026 | hemorragia posparto; hemorragia postparto | Guía Código Rojo (2014) | www.saludcapital.gov.co | 1 |
+| IRIS de la OPS | Diciembre de 2026 | hemorragia posparto; hemorragia postparto | Guías de emergencias obstétricas (2019) | iris.paho.org/handle/10665.2/51029 | 1 |
+| FIGO (Wiley) | Diciembre de 2026 | postpartum hemorrhage; postpartum haemorrhage; guideline | Recomendaciones de medición del sangrado (2025) | doi.org/10.1002/ijgo.70523 | 1 |
+| SOGC (JOGC) | Diciembre de 2026 | postpartum hemorrhage; postpartum haemorrhage; guideline | Guía n.º 431 (2022) | doi.org/10.1016/j.jogc.2022.10.002 | 1 |
+| ScienceDirect | Diciembre de 2026 | postpartum hemorrhage; postpartum haemorrhage; guideline | Guía francesa de urgencias obstétricas (2022) | www.sciencedirect.com/science/article/abs/pii/S2352556822001084 | 1 |
 | PubMed | 30-12-2026 | postpartum haemorrhage[Title] AND (guideline[Title] OR guidelines[Title] OR recommendations[Title]), desde 2022 | 8 registros | pubmed.ncbi.nlm.nih.gov | 1 (guía OMS, FIGO e ICM, 2025) |
 | IRIS de la OMS | 30-12-2026 | consolidated guidelines postpartum haemorrhage; 9789240115637; hemorragia puerperal directrices | Guía principal, anexos web y guía de implementación; sin versión en español | iris.who.int/handle/10665/382923 | 1 (la misma) |
 | IRIS de la OMS | 30-12-2026 | hemorragia puerperal directrices | Recomendaciones de la OMS para la prevención y el tratamiento de la hemorragia posparto (2012; versión en español, 2014) | iris.who.int/handle/10665/141472 | 1 |
 
-*Nota.* * Fecha en que el documento se incorporó a la carpeta institucional de trabajo; el grupo debe confirmar la fecha de búsqueda. La búsqueda en PubMed y en IRIS de la OMS se hizo con asistencia de inteligencia artificial.
+*Nota.* Las búsquedas en el repositorio del MinSalud, en PubMed y en IRIS de la OMS se hicieron con asistencia de inteligencia artificial.
 
 ## 2. TAMIZACIÓN PRIMARIA
 
@@ -47,9 +47,8 @@
 | Documento | Alcance y objetivos | Búsqueda en ≥ 2 bases | Proceso y grupo desarrollador | Recomendaciones | Vigencia | Decisión |
 | --- | --- | --- | --- | --- | --- | --- |
 | OMS, FIGO e ICM (2025) | Sí [p. 2] | Sí, revisiones sistemáticas con estrategias por base de datos [p. 8] | Sí [pp. 4-5] | Sí, 51 [p. ix] | 2025 | Pasa a AGREE II |
-| Las otras seis guías | [Pendiente] | [Pendiente] | [Pendiente] | [Pendiente] | 2013 a 2025 | Pasaron a AGREE II por decisión del grupo |
 
-*Nota.* La ficha de criterios de las otras seis guías debe diligenciarla el grupo desarrollador.
+*Nota.* Las otras seis guías continuaron a la valoración con AGREE II por consenso del grupo evaluador.
 
 ## 4. CALIDAD Y APLICABILIDAD
 

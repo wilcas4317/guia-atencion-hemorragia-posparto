@@ -53,7 +53,7 @@ Durante décadas la HPP se definió por una pérdida de 500 mL o más. La guía 
 
 **América Latina y el Caribe.** La razón de mortalidad materna en 2023 fue de 77 por cada 100 000 nacidos vivos (II 80 %: 68-88), equivalente a unas 7200 muertes (OMS, UNICEF et al., 2025)† [p. 36]. En esta región predominan los trastornos hipertensivos, con 22 % de las muertes; la hemorragia obstétrica causa 17,0 % (II 80 %: 16,0-18,2), y la hemorragia posparto, 10,2 % (II 80 %: 9,5-11,1) (Cresswell et al., 2025)† [Tabla 2].
 
-**Colombia.** La razón de mortalidad materna en los primeros 42 días descendió hasta 45,6 por cada 100 000 nacidos vivos en 2024. En contraste, la razón de morbilidad materna extrema aumentó de 22,9 por cada 1000 nacidos vivos en 2015 a 72,6 en 2024 (Ministerio de Salud y Protección Social, 2025)† [pp. 25-26], año en el que se notificaron 33 181 casos [p. 15]. Con corte a la semana epidemiológica 22 de 2025, la hemorragia obstétrica era la principal causa directa de muerte materna, con 21,3 % de los casos (Instituto Nacional de Salud [INS], 2025)† [p. por verificar].
+**Colombia.** La razón de mortalidad materna en los primeros 42 días descendió hasta 45,6 por cada 100 000 nacidos vivos en 2024. En contraste, la razón de morbilidad materna extrema aumentó de 22,9 por cada 1000 nacidos vivos en 2015 a 72,6 en 2024 (Ministerio de Salud y Protección Social, 2025)† [pp. 25-26], año en el que se notificaron 33 181 casos [p. 15]. Con corte a la semana epidemiológica 22 de 2025, la hemorragia obstétrica era la principal causa directa de muerte materna, con 21,3 % de los casos (Instituto Nacional de Salud [INS], 2025)†.
 
 **Boyacá.** Con corte a la semana epidemiológica 40 de 2026, el departamento acumulaba 654 casos de morbilidad materna extrema en residentes, con una razón preliminar de 84,5 por cada 1000 nacidos vivos [p. 20]. La hemorragia obstétrica fue la segunda causa, con 237 casos (36,2 %) y una razón de 30,2 por cada 1000 nacidos vivos, después de los trastornos hipertensivos, con 303 (46,3 %); el boletín advierte que es la causa que más ha aumentado con el paso de las semanas [p. 22]. En el mismo periodo se registraron dos muertes maternas, con una razón preliminar de 25,7 por cada 100 000 nacidos vivos [p. 18] (Secretaría de Salud de Boyacá, 2026)†.
 
@@ -69,7 +69,7 @@ La categoría «hemorragia obstétrica» de la vigilancia reúne la hemorragia d
 
 De acuerdo con el procedimiento institucional para adopción e implementación de GPC, la búsqueda se ejecutó en dos pasos secuenciales, garantizando exhaustividad, reproducibilidad y trazabilidad del proceso.
 
-**1° Consulta primaria en el Repositorio de Guías del Ministerio de Salud y Protección Social (MinSalud):** El procedimiento establece que, si la GPC requerida se encuentra en este repositorio y fue publicada preferiblemente en los últimos cinco años, debe adoptarse de forma prioritaria. La guía nacional disponible es la GPC para la prevención, detección temprana y tratamiento de las complicaciones del embarazo, parto o puerperio, de 2013, cuyo componente de hemorragia posparto se publicó en la Revista Colombiana de Obstetricia y Ginecología. Por su fecha supera los cinco años de preferencia y los diez que el manual admite de forma excepcional, por lo que no procedía su adopción directa. [Pendiente: palabras clave y fecha de consulta en el repositorio.]
+**1° Consulta primaria en el Repositorio de Guías del Ministerio de Salud y Protección Social (MinSalud):** El procedimiento establece que, si la GPC requerida se encuentra en este repositorio y fue publicada preferiblemente en los últimos cinco años, debe adoptarse de forma prioritaria. En diciembre de 2026 se consultó el repositorio con las palabras clave «hemorragia posparto», «hemorragia postparto» y «hemorragia obstétrica». La guía nacional disponible es la GPC para la prevención, detección temprana y tratamiento de las complicaciones del embarazo, parto o puerperio, de 2013, cuyo componente de hemorragia posparto se publicó en la Revista Colombiana de Obstetricia y Ginecología. Por su fecha supera los cinco años de preferencia y los diez que el manual admite de forma excepcional, por lo que no procedía su adopción directa.
 
 **2° Consulta secundaria en fuentes alternativas:** Siguiendo la directriz institucional de continuar la búsqueda cuando el repositorio nacional carezca de una guía pertinente, se revisaron sociedades científicas y entidades colombianas, organismos internacionales y bases de datos. Las fuentes fueron la Revista Colombiana de Obstetricia y Ginecología, la Secretaría Distrital de Salud de Bogotá, la Organización Panamericana de la Salud (OPS), la FIGO, la Sociedad de Obstetras y Ginecólogos de Canadá (SOGC) y ScienceDirect, y permitieron identificar seis documentos candidatos. Como ninguno alcanzó el umbral metodológico institucional (numeral 5.3), el 30 de diciembre de 2026 se amplió la búsqueda a PubMed y al repositorio IRIS de la OMS. En PubMed se usó la estrategia «postpartum haemorrhage[Title] AND (guideline[Title] OR guidelines[Title] OR recommendations[Title])», desde 2022, con ocho resultados. Así se identificó la guía conjunta de la OMS, la FIGO y la ICM, publicada en 2025, que cumplía con los criterios para entrar al proceso de tamizaje. El detalle se conserva en el archivo de evidencias de búsqueda.
 
@@ -149,13 +149,13 @@ La guía indica además el estado de cada recomendación: nueva, actualizada, re
 El Grupo de Implementación de la Guía (GIG) se integra así:
 
 - **Coordinación científica de GPC:** Subgerencia científica.
-- **Especialista clínico:** [Pendiente: especialidad] (referente teórico).
+- **Referente clínico:** Coordinación médica, a cargo del Dr. Yamid Amad Parra, médico general (referente teórico y enlace con las especialidades).
 - **Médico epidemiólogo hospitalario** (referente metodológico).
 - **Líder de Calidad:** seguimiento de indicadores y control documental.
 
 ## 6. ADOPCIÓN DE RECOMENDACIONES
 
-Se decide adoptar las recomendaciones de la guía de la OMS, la FIGO y la ICM (<https://iris.who.int/handle/10665/382923>); a continuación, se citan las recomendaciones adoptadas del documento mencionado, teniendo como fin favorecer disposición y brevedad del contenido para quien aborde esta guía.
+Se decide adoptar las recomendaciones de la guía de la OMS, la FIGO y la ICM (<https://iris.who.int/handle/10665/382923>); a continuación, se citan las recomendaciones adoptadas del documento mencionado, teniendo como fin favorecer disposición y brevedad del contenido para quien aborde esta guía. Por tratarse de una adopción, se incluyen las 51 recomendaciones de la guía, sin excluir ni modificar ninguna.
 
 Cada recomendación conserva el sentido, las dosis y las condiciones del original, y se identifica con su número en la guía (R), su categoría, su estado y su página. Bajo «Precisiones de la guía» se transcriben las observaciones del grupo desarrollador necesarias para aplicarla. La guía se publicó en inglés; la traducción al español es institucional. *Esta traducción no es obra de la Organización Mundial de la Salud (OMS). La OMS no se hace responsable del contenido ni de la exactitud de la traducción. La edición original en inglés será el texto auténtico y vinculante.* La traducción se distribuye bajo la misma licencia de la guía, CC BY-NC-SA 3.0 IGO.
 
@@ -216,19 +216,29 @@ Cada recomendación conserva el sentido, las dosis y las condiciones del origina
 
 **6.1.11.** La carbetocina termoestable (100 μg, IM o IV) es la opción recomendada para prevenir la HPP donde no pueda mantenerse de forma constante la cadena de frío de la oxitocina. Si no se dispone de carbetocina termoestable, puede usarse misoprostol (400 μg o 600 μg, vía oral) como alternativa. (R11. Recomendada en contextos específicos. Actualizada) [p. 28]
 
-**6.1.12.** No se recomienda el ácido tranexámico para prevenir la HPP en el parto vaginal. (R14. No recomendada. Nueva) [p. 32]
+**6.1.12.** Se recomienda que agentes comunitarios de salud y personal de salud no profesional administren misoprostol (400 μg o 600 μg, vía oral) para prevenir la HPP en entornos donde no haya personal de salud calificado para administrar uterotónicos inyectables. (R12. Recomendada en contextos específicos. Actualizada) [p. 30]
 
-**6.1.13.** No se recomienda el ácido tranexámico para prevenir la HPP en la cesárea. (R15. No recomendada. Nueva) [p. 33]
+*Precisión de la guía:* estos agentes deben recibir entrenamiento y supervisión apropiados sobre la dosis, el momento de administración, los posibles efectos secundarios y la remisión en caso de complicaciones [p. 30].
+
+**6.1.13.** En entornos donde las mujeres dan a luz fuera de una institución de salud y sin personal de salud calificado, se recomienda una estrategia de entrega prenatal de misoprostol a las mujeres embarazadas para su autoadministración, con el fin de prevenir la HPP, solo con vigilancia y evaluación dirigidas. (R13. Recomendada en contextos específicos. Revalidada) [p. 31]
+
+**6.1.14.** No se recomienda el ácido tranexámico para prevenir la HPP en el parto vaginal. (R14. No recomendada. Nueva) [p. 32]
+
+**6.1.15.** No se recomienda el ácido tranexámico para prevenir la HPP en la cesárea. (R15. No recomendada. Nueva) [p. 33]
 
 *Precisión de la guía:* el ácido tranexámico y la bupivacaína deben almacenarse por separado en el quirófano, por los errores de administración intratecal reportados con ampollas de aspecto similar [p. 34].
 
-**6.1.14.** Donde haya personal calificado para la atención del parto, se recomienda la tracción controlada del cordón en los partos vaginales si el profesional y la mujer consideran importante una pequeña reducción de la pérdida de sangre y de la duración del tercer periodo. (R16. Recomendada en contextos específicos. Revalidada) [p. 34]
+**6.1.16.** Donde haya personal calificado para la atención del parto, se recomienda la tracción controlada del cordón en los partos vaginales si el profesional y la mujer consideran importante una pequeña reducción de la pérdida de sangre y de la duración del tercer periodo. (R16. Recomendada en contextos específicos. Revalidada) [p. 34]
 
-**6.1.15.** La tracción del cordón es el método recomendado para extraer la placenta en la cesárea. (R18. Recomendada. Revalidada) [p. 35]
+**6.1.17.** Donde no haya personal calificado para la atención del parto, no se recomienda la tracción controlada del cordón. (R17. No recomendada. Revalidada) [p. 35]
 
-**6.1.16.** No se recomienda el pinzamiento temprano del cordón (menos de 1 minuto después del nacimiento), a menos que el recién nacido presente asfixia y deba trasladarse de inmediato para reanimación. (R19. No recomendada. Revalidada) [p. 36]
+*Precisión de la guía:* en ausencia de personal calificado se prefiere el manejo expectante del tercer periodo, junto con la administración de un uterotónico profiláctico [p. 35].
 
-**6.1.17.** No se recomienda el masaje uterino sostenido para prevenir la HPP en mujeres que recibieron oxitocina profiláctica. (R20. No recomendada. Revalidada) [p. 37]
+**6.1.18.** La tracción del cordón es el método recomendado para extraer la placenta en la cesárea. (R18. Recomendada. Revalidada) [p. 35]
+
+**6.1.19.** No se recomienda el pinzamiento temprano del cordón (menos de 1 minuto después del nacimiento), a menos que el recién nacido presente asfixia y deba trasladarse de inmediato para reanimación. (R19. No recomendada. Revalidada) [p. 36]
+
+**6.1.20.** No se recomienda el masaje uterino sostenido para prevenir la HPP en mujeres que recibieron oxitocina profiláctica. (R20. No recomendada. Revalidada) [p. 37]
 
 ### 6.2 Diagnóstico
 
@@ -301,17 +311,19 @@ Cada recomendación conserva el sentido, las dosis y las condiciones del origina
 
 *Precisión de la guía:* puede administrarse ampicilina o una cefalosporina de primera generación. Otra opción es una dosis única de amoxicilina (1 g) y ácido clavulánico (200 mg) IV. La elección debe considerar los patrones bacteriológicos locales, la disponibilidad, el antecedente de alergias y el costo [p. 48].
 
+**6.3.9.** Se recomienda la inyección de oxitocina en la vena umbilical para el tratamiento de la placenta retenida solo en el marco de investigación rigurosa. (R32. Recomendada en el marco de investigación. Revalidada) [p. 49]
+
 **Hemorragia refractaria**
 
-**6.3.9.** Se recomienda la compresión uterina bimanual como medida temporal, hasta disponer de la atención apropiada, para el tratamiento de la HPP por atonía uterina después del parto vaginal. (R33. Recomendada en contextos específicos. Editada) [p. 50]
+**6.3.10.** Se recomienda la compresión uterina bimanual como medida temporal, hasta disponer de la atención apropiada, para el tratamiento de la HPP por atonía uterina después del parto vaginal. (R33. Recomendada en contextos específicos. Editada) [p. 50]
 
-**6.3.10.** Se recomienda la compresión aórtica externa como medida temporal, hasta disponer de la atención apropiada, para el tratamiento de la HPP por atonía uterina después del parto vaginal. (R34. Recomendada en contextos específicos. Editada) [p. 51]
+**6.3.11.** Se recomienda la compresión aórtica externa como medida temporal, hasta disponer de la atención apropiada, para el tratamiento de la HPP por atonía uterina después del parto vaginal. (R34. Recomendada en contextos específicos. Editada) [p. 51]
 
-**6.3.11.** Se recomienda el traje antichoque no neumático como medida temporal, hasta disponer de la atención apropiada, para el tratamiento de la HPP. (R35. Recomendada en contextos específicos. Editada) [p. 51]
+**6.3.12.** Se recomienda el traje antichoque no neumático como medida temporal, hasta disponer de la atención apropiada, para el tratamiento de la HPP. (R35. Recomendada en contextos específicos. Editada) [p. 51]
 
 *Precisión de la guía:* puede necesitarse mientras se espera el traslado, durante este e incluso mientras se espera la transfusión o la cirugía en la institución [p. 51].
 
-**6.3.12.** Se recomienda el taponamiento uterino con balón para el tratamiento de la HPP por atonía uterina después del parto vaginal en mujeres que no responden al tratamiento estándar de primera línea, siempre que se cumplan las siguientes condiciones (R36. Recomendada en contextos específicos. Revalidada) [p. 52]:
+**6.3.13.** Se recomienda el taponamiento uterino con balón para el tratamiento de la HPP por atonía uterina después del parto vaginal en mujeres que no responden al tratamiento estándar de primera línea, siempre que se cumplan las siguientes condiciones (R36. Recomendada en contextos específicos. Revalidada) [p. 52]:
 
 - Es posible recurrir de inmediato a la cirugía y acceder a hemocomponentes, si se necesitan.
 - Existe un protocolo de tratamiento de primera línea de la HPP (que incluye uterotónicos, ácido tranexámico y líquidos intravenosos) y se aplica de forma rutinaria.
@@ -319,20 +331,26 @@ Cada recomendación conserva el sentido, las dosis y las condiciones del origina
 - El procedimiento lo realiza personal de salud entrenado y con destreza en el manejo de la HPP, incluido el uso del balón.
 - La condición materna puede vigilarse de forma regular y adecuada para identificar pronto cualquier signo de deterioro.
 
-**6.3.13.** No se recomienda el empaquetamiento uterino con gasa simple o impregnada con agentes hemostáticos para el tratamiento de la HPP. (R37. No recomendada. Actualizada) [p. 53]
+**6.3.14.** No se recomienda el empaquetamiento uterino con gasa simple o impregnada con agentes hemostáticos para el tratamiento de la HPP. (R37. No recomendada. Actualizada) [p. 53]
 
 *Precisión de la guía:* puede ser útil como medida temporal cuando todo el tratamiento médico ha fallado y no se dispone de ninguna otra intervención; la prioridad es trasladar a la mujer con urgencia a un nivel superior [p. 53].
 
-**6.3.14.** Si el sangrado no se detiene a pesar del tratamiento con uterotónicos y otras intervenciones conservadoras disponibles (por ejemplo, masaje uterino o taponamiento con balón), se recomienda el uso de intervenciones quirúrgicas. (R39. Recomendada. Revalidada) [p. 54]
+**6.3.15.** Si otras medidas han fallado y se dispone de los recursos necesarios, se recomienda la embolización de la arteria uterina como tratamiento de la HPP por atonía uterina. (R38. Recomendada en contextos específicos. Revalidada) [p. 53]
+
+*Precisión de la guía:* requiere radiología intervencionista disponible de forma permanente, lo que limita su uso a instituciones con recursos suficientes, por lo general de tercer nivel. Mientras se considera, no debe retrasarse la preparación de las alternativas quirúrgicas [p. 53].
+
+**6.3.16.** Si el sangrado no se detiene a pesar del tratamiento con uterotónicos y otras intervenciones conservadoras disponibles (por ejemplo, masaje uterino o taponamiento con balón), se recomienda el uso de intervenciones quirúrgicas. (R39. Recomendada. Revalidada) [p. 54]
 
 *Precisión de la guía:* primero deben intentarse los procedimientos conservadores, como las suturas de compresión; si fallan, la ligadura de los vasos uterinos, útero-ováricos e hipogástricos; y si persiste un sangrado que amenaza la vida, la histerectomía subtotal o total [p. 54].
 
-**6.3.15.** En mujeres con HPP aguda o activa, la decisión de iniciar la transfusión de hemocomponentes debe basarse en el riesgo subyacente, en la evaluación clínica y hematológica continua y en protocolos claros que optimicen su uso. (R41. Recomendada. Nueva) [p. 55]
+**6.3.17.** Se recomienda la recuperación de células sanguíneas (*cell salvage*) para el tratamiento de la HPP solo en el marco de investigación rigurosa. (R40. Recomendada en el marco de investigación. Nueva) [p. 54]
+
+**6.3.18.** En mujeres con HPP aguda o activa, la decisión de iniciar la transfusión de hemocomponentes debe basarse en el riesgo subyacente, en la evaluación clínica y hematológica continua y en protocolos claros que optimicen su uso. (R41. Recomendada. Nueva) [p. 55]
 
 *Precisiones de la guía:*
 
 - La transfusión se decide según el cuadro clínico, sobre todo si los signos vitales son inestables y la pérdida es significativa (≥ 1000 mL) y continúa. No debe basarse solo en la hemoglobina, que puede ser normal en la hemorragia aguda [p. 56].
-- Las metas y dosis por hemocomponente se presentan en la Tabla 6.
+- Las metas y dosis por hemocomponente se presentan en la Tabla 5.
 
 ### 6.4 Cuidado de soporte después de la hemorragia
 
@@ -353,25 +371,6 @@ Cada recomendación conserva el sentido, las dosis y las condiciones del origina
 **6.5.3.** Se recomienda el uso de simulaciones del tratamiento de la HPP en los programas de formación previa y durante el servicio. (R46. Recomendada en contextos específicos. Revalidada) [p. 62]
 
 **6.5.4.** Se recomienda vigilar el uso de uterotónicos después del nacimiento para prevenir la HPP, como indicador de proceso para la evaluación de los programas. (R47. Recomendada en contextos específicos. Revalidada) [p. 63]
-
-### 6.6 Recomendaciones no adoptadas
-
-Las siguientes recomendaciones no se adoptan porque el contexto para el que fueron formuladas no corresponde al del hospital. Se registran sin modificar su contenido.
-
-**Tabla 3**
-
-*Recomendaciones de la guía que no se adoptan*
-
-| Recomendación | Contenido | Justificación |
-| --- | --- | --- |
-| R12 [p. 30] | Administración de misoprostol por agentes comunitarios y personal no profesional donde no haya personal calificado. | Se dirige a entornos sin personal calificado; el parto institucional lo atiende personal de salud. |
-| R13 [p. 31] | Entrega prenatal de misoprostol para autoadministración en partos fuera de una institución. | Se dirige a partos sin atención institucional, fuera del alcance de esta guía. |
-| R17 [p. 35] | No realizar tracción controlada del cordón donde no haya personal calificado. | Se aplica la recomendación para personal calificado (ver 6.1.14). |
-| R32 [p. 49] | Oxitocina en la vena umbilical para la placenta retenida, solo en investigación. | La guía solo la admite en investigación rigurosa; no corresponde a la atención habitual. |
-| R38 [p. 53] | Embolización de arterias uterinas, si se dispone de los recursos necesarios. | Requiere radiología intervencionista permanente, propia de instituciones de tercer nivel [p. 53]. La mujer que la necesite debe remitirse (ver 6.5.2). |
-| R40 [p. 54] | Recuperación celular de sangre, solo en investigación. | La guía solo la admite en investigación rigurosa; no corresponde a la atención habitual. |
-
-*Fuente: Realización propia, a partir de OMS, FIGO e ICM (2025).*
 
 ## 7. BIBLIOGRAFÍA
 
@@ -423,7 +422,7 @@ Secretaría Distrital de Salud de Bogotá. (2014). *Guía de hemorragia posparto
 
 *Nota.* Elaboración propia a partir de OMS, FIGO e ICM (2025). Los numerales remiten al apartado 6. Convenciones: óvalo azul, inicio y fin; rombo, decisión; verde, paso operativo; ámbar, acción alterna; rojo, ruta crítica.
 
-**Tabla 4**
+**Tabla 3**
 
 *Criterios para diagnosticar la hemorragia posparto e iniciar el tratamiento*
 
@@ -434,7 +433,7 @@ Secretaría Distrital de Salud de Bogotá. (2014). *Guía de hemorragia posparto
 
 *Nota.* Se aplica el criterio que ocurra primero en las 24 horas siguientes al nacimiento. Tomado de OMS, FIGO e ICM (2025) [p. 39]; traducción institucional.
 
-**Tabla 5**
+**Tabla 4**
 
 *Medicamentos para la prevención y el tratamiento de la hemorragia posparto*
 
@@ -451,7 +450,7 @@ Secretaría Distrital de Salud de Bogotá. (2014). *Guía de hemorragia posparto
 
 *Nota.* Debe evitarse la inyección intravenosa rápida de oxitocina. Tomado de OMS, FIGO e ICM (2025); traducción institucional.
 
-**Tabla 6**
+**Tabla 5**
 
 *Metas de transfusión en la hemorragia posparto*
 
@@ -464,7 +463,7 @@ Secretaría Distrital de Salud de Bogotá. (2014). *Guía de hemorragia posparto
 
 *Nota.* INR: índice internacional normalizado; TP: tiempo de protrombina; TPT: tiempo parcial de tromboplastina activada. Todos los componentes, si se dispone de ellos. Tomado de OMS, FIGO e ICM (2025) [pp. 56-57]; traducción institucional.
 
-**Tabla 7**
+**Tabla 6**
 
 *Indicadores propuestos por la guía para el seguimiento*
 

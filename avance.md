@@ -6,7 +6,7 @@ Documento de trabajo. Borrador completo (apartados 1 a 10) redactado, pendiente 
 ## Decisiones confirmadas
 
 - Tipo de documento: adopción de GPC, según el manual institucional MN-GEC-01.
-- Modalidad: adopción, no adaptación. Las recomendaciones se transcriben sin modificar su contenido; las que no apliquen al hospital se registran como no adoptadas, con su justificación.
+- Modalidad: adopción, no adaptación. Se incluyen las 51 recomendaciones de la guía, sin excluir ni modificar ninguna.
 - Sedes: principal y centros de salud adscritos.
 - Guía elegida por el grupo: *Consolidated guidelines for the prevention, diagnosis and treatment of postpartum haemorrhage* (OMS, FIGO e ICM, 2025). Es la única que alcanzó el umbral AGREE II.
 
@@ -41,7 +41,6 @@ Umbral del manual: D3 y D6 iguales o superiores a 60 %. Solo lo alcanza la guía
 - Criterio diagnóstico: pérdida ≥ 300 mL con un signo hemodinámico anormal, o ≥ 500 mL, en las primeras 24 horas; evidencia más limitada en cesárea [pp. 39-40].
 - No aborda la hemorragia secundaria (después de 24 horas).
 - Tamización secundaria propuesta: cumple. Aplicabilidad propuesta: sí. Ambas requieren confirmación del grupo.
-- Recomendaciones sobre las que el grupo debe decidir si se adoptan o no, sin modificarlas: 12, 13 y 17 (partos sin personal calificado); 32 y 40 (solo en investigación); 38 (embolización); 36 (balón uterino, con condiciones, p. 52); 9.1 (metilergonovina, no recomendada para prevención, p. 25).
 
 ## Alcance aprobado
 
@@ -52,10 +51,9 @@ Umbral del manual: D3 y D6 iguales o superiores a 60 %. Solo lo alcanza la guía
 
 1. Revisar el borrador completo (`documento/Guia_Adopcion_Hemorragia_posparto.docx`). Los campos por diligenciar están resaltados en amarillo.
 2. Firmar la calculadora AGREE II.
-3. Recursos por sede: ginecología, anestesia y quirófano 24 horas; hemocomponentes; bolsas calibradas; balón uterino; traje antichoque; uterotónicos y ácido tranexámico; tiempo de traslado.
-4. Búsqueda realizada: fechas, términos y resultados, incluida la consulta al repositorio del MinSalud (numeral 5.1).
-5. Recomendación global de la guía 4 sin consenso (un «Sí» y dos «No se adopta»).
-6. Plantilla institucional, código, versión, datos locales y nombres de quienes elaboran, revisan y aprueban.
+3. Recursos por sede, para la implementación: ginecología, anestesia y quirófano 24 horas; hemocomponentes; bolsas calibradas; balón uterino; traje antichoque; uterotónicos y ácido tranexámico; tiempo de traslado.
+4. Recomendación global de la guía 4 sin consenso (un «Sí» y dos «No se adopta»).
+5. Código del documento; quién revisa y quién aprueba, con cargos y fechas.
 
 ## Archivos
 
