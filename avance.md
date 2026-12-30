@@ -1,7 +1,7 @@
 # Adopción de GPC de hemorragia posparto: estado del proceso
 
 Hospital Regional Valle de Tenza E.S.E. Corte: 30 de diciembre de 2026.
-Documento de trabajo. Todavía no se ha redactado ningún apartado de la guía institucional.
+Documento de trabajo. Apartado 1 redactado, pendiente de aprobación.
 
 ## Decisiones confirmadas
 
@@ -10,9 +10,19 @@ Documento de trabajo. Todavía no se ha redactado ningún apartado de la guía i
 - Sedes: principal y centros de salud adscritos.
 - Guía elegida por el grupo: *Consolidated guidelines for the prevention, diagnosis and treatment of postpartum haemorrhage* (OMS, FIGO e ICM, 2025). La selección queda en firme cuando alcance el umbral AGREE II.
 
+## Evaluadores AGREE II
+
+| Evaluador | Nombre | Profesión y especialidad |
+|---|---|---|
+| 1 | Dr. Yamid Amad Parra | Por confirmar |
+| 2 | Enfermera Jefe Nancy Milena Tovar | Por confirmar |
+| 3 | Dr. William Ricardo Castañeda | Por confirmar |
+
+La numeración es la misma en la calculadora y en `puntuaciones.json` (primer, segundo y tercer valor de cada ítem). Se declarará también en el numeral 5.3 de la guía institucional.
+
 ## AGREE II de las guías evaluadas
 
-Tres evaluadores. Umbral del manual: D3 y D6 iguales o superiores a 60 %. Ninguna de las seis guías lo alcanza.
+Umbral del manual: D3 y D6 iguales o superiores a 60 %. Ninguna de las seis guías lo alcanza.
 
 | Guía | D1 | D2 | D3 | D4 | D5 | D6 |
 |---|---|---|---|---|---|---|
@@ -33,14 +43,14 @@ Tres evaluadores. Umbral del manual: D3 y D6 iguales o superiores a 60 %. Ningun
 - Tamización secundaria propuesta: cumple. Aplicabilidad propuesta: sí. Ambas requieren confirmación del grupo.
 - Recomendaciones sobre las que el grupo debe decidir si se adoptan o no, sin modificarlas: 12, 13 y 17 (partos sin personal calificado); 32 y 40 (solo en investigación); 38 (embolización); 36 (balón uterino, con condiciones, p. 52); 9.1 (metilergonovina, no recomendada para prevención, p. 25).
 
-## Alcance propuesto, pendiente de aprobación
+## Alcance aprobado
 
 - Incluye: gestantes en control prenatal (prevención de anemia), trabajo de parto, parto vaginal o cesárea hasta las primeras 24 horas y cuidado de soporte posterior a la hemorragia.
 - Excluye: hemorragia secundaria, hemorragia anteparto y hemorragia asociada al aborto.
 
 ## Pendientes
 
-1. Aprobar el alcance para redactar el apartado 1.
+1. Aprobar el apartado 1 (`documento/guia_adopcion_hpp.md`).
 2. Calificar la hoja «GUIA 7» de la calculadora (tres evaluadores), con su profesión y firma.
 3. Recursos por sede: ginecología, anestesia y quirófano 24 horas; hemocomponentes; bolsas calibradas; balón uterino; traje antichoque; uterotónicos y ácido tranexámico; tiempo de traslado.
 4. Búsqueda realizada: fechas, términos y resultados, incluida la consulta al repositorio del MinSalud (numeral 5.1).
@@ -49,7 +59,8 @@ Tres evaluadores. Umbral del manual: D3 y D6 iguales o superiores a 60 %. Ningun
 
 ## Archivos
 
-- `agree-ii/AGREE_II_Hemorragia_posparto_con_GUIA_7.xlsx`: calculadora sin nombres de evaluadores, con la hoja «GUIA 7» en blanco.
-- `agree-ii/puntuaciones.json`: puntajes por ítem de las seis guías, sin nombres.
+- `agree-ii/AGREE_II_Hemorragia_posparto_con_GUIA_7.xlsx`: calculadora con los nombres de los evaluadores y la hoja «GUIA 7» en blanco.
+- `agree-ii/puntuaciones.json`: puntajes por ítem de las seis guías, en el orden evaluador 1, 2 y 3.
+- `documento/guia_adopcion_hpp.md`: texto de la guía institucional.
 - `fuentes/OMS_FIGO_ICM_2025_9789240115637-eng.pdf`: guía original, © Organización Mundial de la Salud 2025, licencia [CC BY-NC-SA 3.0 IGO](https://creativecommons.org/licenses/by-nc-sa/3.0/igo). Fuente: <https://iris.who.int/handle/10665/382923>.
 - La guía OPS/OMS de 2019 no se incluye porque tiene todos los derechos reservados: <https://iris.paho.org/handle/10665.2/51029>.
