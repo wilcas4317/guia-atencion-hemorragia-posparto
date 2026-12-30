@@ -1,0 +1,25 @@
+digraph algoritmo_1a {
+  graph [rankdir=TB, splines=ortho, nodesep=0.75, ranksep=0.32, pad=0.25, fontname="Arial", forcelabels=true, newrank=true];
+  node  [fontname="Arial", fontsize=12, style="filled", penwidth=1.2, margin="0.16,0.09"];
+  edge  [fontname="Arial", fontsize=12, color="#808080", fontcolor="#404040", arrowsize=0.8, penwidth=1.3];
+  inicio [shape=oval, fillcolor="#1F4E79", fontcolor="white", color="#1F4E79", group="eje", label="Mujer en control prenatal,\ntrabajo de parto o cesárea"];
+  p1 [shape=box, fillcolor="#E2EFDA", color="#70AD47", group="eje", label="Prevenir y tratar la anemia en el embarazo\n(ver 6.1.1 a 6.1.4)"];
+  p2 [shape=box, fillcolor="#E2EFDA", color="#70AD47", group="eje", label="Uterotónico en el primer minuto tras el nacimiento:\noxitocina 10 UI IM o IV lenta, de elección\n(ver 6.1.7, 6.1.8 y 6.1.10)"];
+  p3 [shape=box, fillcolor="#E2EFDA", color="#70AD47", group="eje", label="Medir el sangrado de forma objetiva;\nvigilar signos vitales y tono uterino\n(ver 6.2.1 y 6.2.3)"];
+  d1 [shape=diamond, fillcolor="#DEEAF6", color="#5B9BD5", margin="0.02,0.02", group="eje", label="¿≥ 300 mL con signo\nhemodinámico anormal,\no ≥ 500 mL?\n(ver 6.2.2)"];
+  p4 [shape=box, fillcolor="#E2EFDA", color="#70AD47", label="Continuar la vigilancia\nlas primeras 24 horas,\ncon énfasis en las\nprimeras 2 (ver 6.2.2)"];
+  c1 [shape=box, fillcolor="#FBE4D5", color="#C55A11", group="eje", label="HPP: activar el protocolo e iniciar el paquete\nen los primeros 15 minutos (ver 6.3.6 y 6.5.1)"];
+  c2 [shape=box, fillcolor="#FBE4D5", color="#C55A11", group="eje", label="Simultáneo: masaje uterino, oxitocina 10 UI IV lenta,\nácido tranexámico 1 g IV en 10 min (≤ 3 h del parto),\ncristaloides y examen genital y de la placenta\n(ver 6.3.1 y 6.3.3 a 6.3.6)"];
+  d2 [shape=diamond, fillcolor="#DEEAF6", color="#5B9BD5", margin="0.02,0.02", group="eje", label="¿Cede el\nsangrado?\n(ver 6.3.6)"];
+  p5 [shape=box, fillcolor="#E2EFDA", color="#70AD47", label="Cuidado posparto; si hubo\nHPP, cuidado de soporte\n(ver 6.4.1 y 6.4.2)"];
+  fin1 [shape=oval, fillcolor="#1F4E79", fontcolor="white", color="#1F4E79", label="Seguimiento\nposparto"];
+  fin2 [shape=oval, fillcolor="#1F4E79", fontcolor="white", color="#1F4E79", group="eje", label="Hemorragia refractaria:\ncontinúa en la Figura 1b"];
+  inicio -> p1 -> p2 -> p3 -> d1;
+  d1 -> c1 [xlabel="Sí  "];
+  d1 -> p4 [xlabel="No"];
+  c1 -> c2 -> d2;
+  d2 -> p5 [xlabel="Sí"];
+  d2 -> fin2 [xlabel="No  "];
+  p5 -> fin1; p4 -> p5;
+  {rank=same; d1; p4;} {rank=same; d2; p5;} {rank=same; fin1; fin2;}
+}
