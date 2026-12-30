@@ -1,0 +1,16 @@
+// Figura 4. Interpretación del índice de choque en el posparto.
+digraph indice_choque {
+  graph [pad=0.03, fontname="Arial"];
+  node  [fontname="Arial", fontsize=12];
+  escala [shape=plain, label=<
+    <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="4" CELLPADDING="7">
+      <TR><TD COLSPAN="4" COLOR="#1F4E79" BGCOLOR="#1F4E79"><FONT COLOR="white"><B>Índice de choque = pulso ÷ presión arterial sistólica</B></FONT></TD></TR>
+      <TR>
+        <TD COLOR="#70AD47" BGCOLOR="#E2EFDA"><FONT POINT-SIZE="18"><B>0,7 a 0,9</B></FONT><BR/><B>Habitual en el posparto</B><BR/>Continuar la vigilancia<BR/>(Figura 1)</TD>
+        <TD COLOR="#BF9000" BGCOLOR="#FFF2CC"><FONT POINT-SIZE="18"><B>Mayor de 0,9</B></FONT><BR/><B>Alerta</B><BR/>Vigilar más de cerca<BR/>y medir el sangrado</TD>
+        <TD COLOR="#C55A11" BGCOLOR="#FBE4D5"><FONT POINT-SIZE="18"><B>Mayor de 1</B></FONT><BR/><B>Signo anormal</B><BR/>Con pérdida ≥ 300 mL hay<BR/>hemorragia: tratar (Figura 2)</TD>
+        <TD COLOR="#C55A11" BGCOLOR="#F4B183"><FONT POINT-SIZE="18"><B>1,7 o más</B></FONT><BR/><B>Crítico</B><BR/>Riesgo alto de desenlace grave:<BR/>tratar y escalar (Figuras 2 y 3)</TD>
+      </TR>
+      <TR><TD COLSPAN="4" COLOR="#5B9BD5" BGCOLOR="#DEEAF6"><B>Regla rápida:</B> si el pulso es mayor que la sistólica, el índice es mayor de 1.  Ejemplo: 120 ÷ 100 = 1,2</TD></TR>
+    </TABLE>>];
+}

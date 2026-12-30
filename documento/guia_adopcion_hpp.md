@@ -389,7 +389,17 @@ Bagou, G., Sentilhes, L., Mercier, F. J., Berveiller, P., Blanc, J., Cesareo, E.
 
 Begum, F., Nieto-Calvache, A. J., Schlembach, D., Hofmyer, J., Palacios-Jaraquemada, J., Bhardwaj, A., Suarez, M. A., Burgos-Luna, J. M., Beyeza-Kashesya, J., Ubom, A. E., Wright, A., & FIGO Committee on Childbirth and PPH. (2025). FIGO recommendations on objective measurement of blood loss after birth for early detection of postpartum hemorrhage. *International Journal of Gynaecology and Obstetrics, 171*(3), 933-950. <https://doi.org/10.1002/ijgo.70523>
 
+Carle, C., Alexander, P., Columb, M., & Johal, J. (2013). Design and internal validation of an obstetric early warning score: Secondary analysis of the Intensive Care National Audit and Research Centre Case Mix Programme database. *Anaesthesia, 68*(4), 354-367. <https://doi.org/10.1111/anae.12180> †
+
+Chester-Jones, M., Kirtley, S., Er, F., Jogarah, V., Qiao, Y., Tunn, R., Vides, N., Watkinson, P. J., Knight, M., Gerry, S., & Collins, G. S. (2025). Maternal early warning scores shown to be methodologically weak and at high risk of bias. *Journal of Clinical Epidemiology, 184*, 111833. <https://doi.org/10.1016/j.jclinepi.2025.111833> †
+
 Cresswell, J. A., Alexander, M., Chong, M. Y. C., Link, H. M., Pejchinovska, M., Gazeley, U., Ahmed, S. M. A., Chou, D., Moller, A.-B., Simpson, D., Alkema, L., Villanueva, G., Sguassero, Y., Tunçalp, Ö., Long, Q., Xiao, S., & Say, L. (2025). Global and regional causes of maternal deaths 2009-20: A WHO systematic analysis. *The Lancet Global Health, 13*(4), e626-e634. <https://doi.org/10.1016/S2214-109X(24)00560-6> †
+
+El Ayadi, A. M., Nathan, H. L., Seed, P. T., Butrick, E. A., Hezelgrave, N. L., Shennan, A. H., & Miller, S. (2016). Vital sign prediction of adverse maternal outcomes in women with hypovolemic shock: The role of shock index. *PLoS ONE, 11*(2), e0148729. <https://doi.org/10.1371/journal.pone.0148729> †
+
+Escobar, M. F., Nassar, A. H., Theron, G., Barnea, E. R., Nicholson, W., Ramasauskaite, D., Lloyd, I., Chandraharan, E., Miller, S., Burke, T., Ossanan, G., Carvajal, J. A., Ramos, I., Hincapie, M. A., Loaiza, S., Nasner, D., & FIGO Safe Motherhood and Newborn Health Committee. (2022). FIGO recommendations on the management of postpartum hemorrhage 2022. *International Journal of Gynecology & Obstetrics, 157*(S1), 3-50. <https://doi.org/10.1002/ijgo.14116> †
+
+Gallos, I., Williams, C. R., Price, M. J., Tobias, A., Devall, A., Allotey, J., Althabe, F., Cresswell, J. A., Durocher, J., Metin Gülmezoglu, A., Haslinger, C., Pacagnella, R. C., Sentilhes, L., Sobhy, S., Yunas, I., Deeks, J. J., Coomarasamy, A., Oladapo, O. T., & WHO Consortium on Postpartum Haemorrhage Definition. (2025). Prognostic accuracy of clinical markers of postpartum bleeding in predicting maternal mortality or severe morbidity: A WHO individual participant data meta-analysis. *The Lancet, 406*(10514), 1969-1982. <https://doi.org/10.1016/S0140-6736(25)01639-3> †
 
 Hospital Regional Valle de Tenza E.S.E. (2025). *Manual para la adopción e implementación de guías de práctica clínica* (MN-GEC-01, versión 1).
 
@@ -397,13 +407,23 @@ Hospital Regional Valle de Tenza E.S.E. (2026). *Consolidado de morbilidad, segu
 
 Instituto Nacional de Salud. (2025). *Boletín Epidemiológico Semanal: semana epidemiológica 22 de 2025*. <https://www.ins.gov.co/BibliotecaDigital/2025-boletin-epidemiologico-semana-22.pdf> †
 
+Kuhrt, K., Janneh, F., Cole, R., Ridout, A., Fernandez-Turienzo, C., Seed, P. T., Bramham, K., & Shennan, A. H. (2025). Evaluating shock index for prediction of adverse maternal outcomes related to postpartum haemorrhage and maternal sepsis in Sierra Leone: A prospective observational cohort study. *eClinicalMedicine, 89*, 103578. <https://doi.org/10.1016/j.eclinm.2025.103578> †
+
+Ministerio de Salud y Protección Social. (2018, 2 de agosto). *Resolución 3280 de 2018*. <https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-3280-de-2018.pdf> †
+
 Ministerio de Salud y Protección Social. (2025). *Trayectorias de la morbilidad y mortalidad materna en Colombia, 2015-2024*. <https://minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/ED/PSP/trayectoria-morbilidad-mortalidad-materna-colombia-2015-2024.pdf> †
+
+Ministerio de Salud y Protección Social, & Colciencias. (2013). *Guías de práctica clínica para la prevención, detección temprana y tratamiento de las complicaciones del embarazo, parto o puerperio* (Guías n.º 11-15). <https://www.minsalud.gov.co/sites/rid/lists/BibliotecaDigital/RIDE/INEC/IETS/Gu%C3%ADa.completa.Embarazo.Parto.2013.pdf> †
+
+Mizutani, H., Ushida, T., Ozeki, K., Tano, S., Iitani, Y., Imai, K., Nishiwaki, K., Kajiyama, H., & Kotani, T. (2024). Predictive performance of Shock Index for postpartum hemorrhage during cesarean delivery. *International Journal of Obstetric Anesthesia, 58*, 103957. <https://doi.org/10.1016/j.ijoa.2023.103957> †
 
 Organización Mundial de la Salud, Federación Internacional de Ginecología y Obstetricia, & Confederación Internacional de Matronas. (2025). *Consolidated guidelines for the prevention, diagnosis and treatment of postpartum haemorrhage*. Organización Mundial de la Salud. Licencia CC BY-NC-SA 3.0 IGO. <https://iris.who.int/handle/10665/382923> †
 
 Organización Mundial de la Salud, Fondo de las Naciones Unidas para la Infancia, Fondo de Población de las Naciones Unidas, Grupo Banco Mundial, & Departamento de Asuntos Económicos y Sociales de las Naciones Unidas. (2025). *Trends in maternal mortality estimates 2000 to 2023*. Organización Mundial de la Salud. <https://iris.who.int/handle/10665/381012> †
 
 Organización Panamericana de la Salud. (2019). *Guías para la atención de las principales emergencias obstétricas* (2.ª ed.). <https://iris.paho.org/handle/10665.2/51029>
+
+Paternina-Caicedo, A., Miranda, J., Bourjeily, G., Levinson, A., Dueñas, C., Bello-Muñoz, C., & Rojas-Suarez, J. A. (2017). Performance of the Obstetric Early Warning Score in critically ill patients for the prediction of maternal death. *American Journal of Obstetrics and Gynecology, 216*(1), 58.e1-58.e8. <https://doi.org/10.1016/j.ajog.2016.09.103> †
 
 Representantes del Grupo Desarrollador de la Guía, Universidad Nacional de Colombia, & Alianza CINETS. (2013). Guía de práctica clínica para la prevención y el manejo de la hemorragia posparto y complicaciones del choque hemorrágico. *Revista Colombiana de Obstetricia y Ginecología, 64*(4), 425-452.
 
@@ -448,7 +468,7 @@ La Tabla 3 resume la prevención; las Figuras 1 a 3, el diagnóstico y el tratam
 
 ![](algoritmo_1_diagnostico.png){width=16cm}
 
-*Nota.* Elaboración propia a partir de OMS, FIGO e ICM (2025). Los numerales remiten al apartado 6. Índice de choque: pulso dividido por la presión sistólica. Los criterios son los mismos en la cesárea; allí la anestesia puede alterar los signos, pero la mayor pérdida de sangre no debe considerarse normal (ver 6.2.2). Convenciones: óvalo azul, inicio y fin; rombo, decisión; verde, paso operativo; rojo, ruta crítica.
+*Nota.* Elaboración propia a partir de OMS, FIGO e ICM (2025). Los numerales remiten al apartado 6. Índice de choque: pulso dividido por la presión sistólica (ver Figura 4). Los criterios son los mismos en la cesárea; allí la anestesia puede alterar los signos, pero la mayor pérdida de sangre no debe considerarse normal (ver 6.2.2). Convenciones: óvalo azul, inicio y fin; rombo, decisión; verde, paso operativo; rojo, ruta crítica.
 
 **Figura 2**
 
@@ -521,6 +541,68 @@ La Tabla 3 resume la prevención; las Figuras 1 a 3, el diagnóstico y el tratam
 | Resultado | Proporción de mujeres con HPP grave que murieron |
 
 *Nota.* Tomado de OMS, FIGO e ICM (2025) [p. 69]; traducción institucional.
+
+**Herramientas para valorar la gravedad**
+
+Estas herramientas se agregan a la guía adoptada. Provienen de la normativa colombiana y de otras fuentes científicas, y no reemplazan los criterios de la Figura 1. El color se intensifica con la gravedad.
+
+**Tabla 8**
+
+*Clasificación del grado de choque por hemorragia*
+
+| Grado | Pérdida de sangre | Sensorio | Perfusión | Pulso (lpm) | Presión sistólica (mmHg) | Transfusión |
+| --- | --- | --- | --- | --- | --- | --- |
+| Compensado | 10 a 15 % (500 a 1000 mL) | Normal | Normal | 60 a 90 | > 90 | Usualmente no requerida |
+| Leve | 16 a 25 % (1000 a 1500 mL) | Normal o agitada | Palidez y frialdad | 91 a 100 | 80 a 90 | Posible |
+| Moderado | 26 a 35 % (1500 a 2000 mL) | Agitada | Palidez, frialdad y sudoración | 101 a 120 | 70 a 79 | Usualmente requerida |
+| Severo | > 35 % (> 2000 mL) | Letárgica o inconsciente | Palidez, frialdad, sudoración y llenado capilar > 3 segundos | > 120 | < 70 | Transfusión masiva probable |
+
+*Nota.* Pérdida estimada para una mujer de 50 a 70 kg. Tomado de Ministerio de Salud y Protección Social [MinSalud] (2018)† [p. 339]; la pérdida del grado severo, de OPS (2019) [p. HPP-4].
+
+**Utilidad.** Permite estimar en segundos cuánta sangre se ha perdido y qué tan grave está la mujer. El grado lo define el parámetro más alterado, y cualquier grado obliga a activar el código rojo obstétrico (MinSalud, 2018)† [p. 291]. El sensorio y la perfusión se valoran primero, porque el pulso y la presión se alteran tarde en la mujer embarazada (MinSalud y Colciencias, 2013)† [pp. 494-495]. En el choque compensado los signos vitales son normales aunque se hayan perdido hasta 1000 mL; por eso el tratamiento no debe esperar a la hipotensión.
+
+**Figura 4**
+
+*Interpretación del índice de choque en el posparto*
+
+![](figura_4_indice_choque.png){width=16cm}
+
+*Nota.* Elaboración propia. Umbrales: 0,7 a 0,9 y mayor de 0,9, Escobar et al. (2022)†; mayor de 1, la guía adoptada (ver 6.2.2); 1,7 o más, El Ayadi et al. (2016)† y Kuhrt et al. (2025)†.
+
+**Utilidad.** Ante una pérdida de sangre, el pulso sube antes de que caiga la presión sistólica; por eso el índice alerta más temprano que la presión sola (Escobar et al., 2022)† [sección 5.1]. Con los rangos de la Tabla 8, un índice de 1 separa el choque compensado del leve, y uno de 1,7, el moderado del severo (cálculo propio). Un índice normal no descarta la hemorragia: el umbral de 1 identifica a cerca de la mitad de las mujeres con desenlaces graves (Gallos et al., 2025)† [Tabla 1], y es menos confiable en la cesárea (Mizutani et al., 2024)† y en la hipertensión (Kuhrt et al., 2025)†.
+
+**Tabla 9**
+
+*Escala obstétrica de alerta temprana: puntos por parámetro*
+
+| Parámetro | 3 | 2 | 1 | 0 | 1 | 2 | 3 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Presión sistólica (mmHg) | < 80 | 80-89 | | 90-139 | 140-149 | 150-159 | ≥ 160 |
+| Presión diastólica (mmHg) | | | | < 90 | 90-99 | 100-109 | ≥ 110 |
+| Frecuencia respiratoria (rpm) | < 10 | | | 10-17 | 18-24 | 25-29 | ≥ 30 |
+| Frecuencia cardiaca (lpm) | < 60 | | | 60-110 | | 111-149 | ≥ 150 |
+| Oxígeno requerido para saturación > 95 % | | | | Aire ambiente | 24-39 % | | ≥ 40 % |
+| Temperatura (°C) | < 34,0 | | 34,0-35,0 | 35,1-37,9 | 38,0-38,9 | | ≥ 39,0 |
+| Estado de conciencia | | | | Alerta | | | No alerta |
+
+*Nota.* El puntaje total es la suma de los siete parámetros. Tomado de MinSalud (2018)† [p. 338], que la denomina *Maternal Early Obstetric Warning Score* [p. 287]. Corresponde a la escala de Carle et al. (2013)†, según OPS (2019) [p. SAT-6].
+
+**Utilidad.** Convierte siete parámetros en un solo puntaje y detecta el deterioro por cualquier causa, no solo por hemorragia. Es obligatoria en el puerperio (MinSalud, 2018)† [pp. 2, 287, 290]. No reemplaza la Figura 1: un pulso de 108 y una sistólica de 98 suman 0 puntos, aunque el índice de choque ya es de 1,1.
+
+**Tabla 10**
+
+*Respuesta según el puntaje de la escala*
+
+| Puntaje total | Vigilancia | A quién llamar |
+| --- | --- | --- |
+| 0 | De rutina | Sin llamado adicional |
+| 1 a 3 | Mínimo cada 4 horas | Enfermera a cargo |
+| 4 o 5, o 3 puntos en un solo parámetro | Mínimo cada hora | Urgente: equipo médico a cargo y personal con competencias en enfermedad aguda |
+| 6 o más | Monitoreo continuo de signos vitales | Emergente: equipo con competencias en cuidado crítico |
+
+*Nota.* En las 2 primeras horas del posparto los signos se toman cada 15 minutos, sin importar el puntaje [p. 287]. Tomado de MinSalud (2018)† [p. 338].
+
+**Utilidad.** Traduce el puntaje en una conducta, cada cuánto vigilar y a quién llamar, para que la respuesta no dependa de la experiencia de quien toma los signos. En mujeres colombianas en cuidado intensivo, la escala predijo la muerte materna con un área bajo la curva de 0,84 (Paternina-Caicedo et al., 2017)†. Sin embargo, la evidencia que respalda estas escalas es metodológicamente débil (Chester-Jones et al., 2025)†: apoya el juicio clínico, no lo sustituye.
 
 ## 9. RESOLUCIÓN Y APROBACIÓN
 

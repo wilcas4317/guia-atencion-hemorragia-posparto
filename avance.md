@@ -8,7 +8,8 @@ Documento de trabajo. Borrador completo (apartados 1 a 10) redactado, pendiente 
 - Tipo de documento: adopción de GPC, según el manual institucional MN-GEC-01.
 - Modalidad: adopción, no adaptación. Se incluyen las 51 recomendaciones de la guía, sin excluir ni modificar ninguna.
 - Sedes: principal y centros de salud adscritos.
-- Anexos: la prevención se presenta en una tabla (Tabla 3); las figuras se limitan al diagnóstico y al tratamiento.
+- Anexos: la prevención se presenta en una tabla (Tabla 3); las figuras 1 a 3 se limitan al diagnóstico y al tratamiento.
+- Herramientas de apoyo, ajenas a la guía adoptada: grados de choque (Tabla 8), índice de choque (Figura 4) y escala obstétrica de alerta temprana (Tablas 9 y 10). Las tablas se tomaron de la Resolución 3280 de 2018, anexos 5 y 6.
 - Guía elegida por el grupo: *Consolidated guidelines for the prevention, diagnosis and treatment of postpartum haemorrhage* (OMS, FIGO e ICM, 2025). Es la única que alcanzó el umbral AGREE II.
 
 ## Evaluadores AGREE II
@@ -54,7 +55,8 @@ Umbral del manual: D3 y D6 iguales o superiores a 60 %. Solo lo alcanza la guía
 2. Firmar la calculadora AGREE II.
 3. Recursos por sede, para la implementación: ginecología, anestesia y quirófano 24 horas; hemocomponentes; bolsas calibradas; balón uterino; traje antichoque; uterotónicos y ácido tranexámico; tiempo de traslado.
 4. Recomendación global de la guía 4 sin consenso (un «Sí» y dos «No se adopta»).
-5. Código del documento; quién revisa y quién aprueba, con cargos y fechas.
+5. Diferencias entre la guía adoptada y la Resolución 3280 de 2018 (umbral diagnóstico y dosis de oxitocina y misoprostol): decidir si se documentan en un anexo.
+6. Código del documento; quién revisa y quién aprueba, con cargos y fechas.
 
 ## Archivos
 
@@ -63,5 +65,6 @@ Umbral del manual: D3 y D6 iguales o superiores a 60 %. Solo lo alcanza la guía
 - `documento/Guia_Adopcion_Hemorragia_posparto.docx`: borrador de la guía institucional; su texto fuente es `documento/guia_adopcion_hpp.md`.
 - `documento/Evidencias_Busqueda_Hemorragia_posparto.docx`: registro de búsqueda y tamización.
 - `documento/algoritmo_1_diagnostico.*`, `algoritmo_2_primera_respuesta.*` y `algoritmo_3_refractaria.*`: algoritmos de diagnóstico, primera respuesta y hemorragia refractaria, en imagen y en fuente Graphviz.
+- `documento/figura_4_indice_choque.*`: interpretación del índice de choque, en imagen y en fuente Graphviz.
 - `fuentes/OMS_FIGO_ICM_2025_9789240115637-eng.pdf`: guía original, © Organización Mundial de la Salud 2025, licencia [CC BY-NC-SA 3.0 IGO](https://creativecommons.org/licenses/by-nc-sa/3.0/igo). Fuente: <https://iris.who.int/handle/10665/382923>.
 - La guía OPS/OMS de 2019 no se incluye porque tiene todos los derechos reservados: <https://iris.paho.org/handle/10665.2/51029>.
