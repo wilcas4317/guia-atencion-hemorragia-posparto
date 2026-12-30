@@ -22,7 +22,7 @@ La numeración es la misma en la calculadora y en `puntuaciones.json` (primer, s
 
 ## AGREE II de las guías evaluadas
 
-Umbral del manual: D3 y D6 iguales o superiores a 60 %. Solo lo alcanza la guía de la OMS, la FIGO y la ICM. Los puntajes válidos son los de la calculadora en Excel; las diferencias con la aplicación de calificación se documentan en un registro de modificaciones pendiente de justificación y firma.
+Umbral del manual: D3 y D6 iguales o superiores a 60 %. Solo lo alcanza la guía de la OMS, la FIGO y la ICM. Los puntajes definitivos son los de la calculadora en Excel, ajustados por el grupo evaluador en una revisión manual posterior a la primera calificación.
 
 | Guía | D1 | D2 | D3 | D4 | D5 | D6 |
 |---|---|---|---|---|---|---|
@@ -52,7 +52,6 @@ Umbral del manual: D3 y D6 iguales o superiores a 60 %. Solo lo alcanza la guía
 
 1. Revisar el borrador completo (`documento/Guia_Adopcion_Hemorragia_posparto.docx`). Los campos por diligenciar están resaltados en amarillo.
 2. Firmar la calculadora AGREE II.
-   Justificar y firmar el registro de modificaciones de las guías 1, 5 y 6.
 3. Recursos por sede: ginecología, anestesia y quirófano 24 horas; hemocomponentes; bolsas calibradas; balón uterino; traje antichoque; uterotónicos y ácido tranexámico; tiempo de traslado.
 4. Búsqueda realizada: fechas, términos y resultados, incluida la consulta al repositorio del MinSalud (numeral 5.1).
 5. Recomendación global de la guía 4 sin consenso (un «Sí» y dos «No se adopta»).

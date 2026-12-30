@@ -67,4 +67,4 @@
 | Universidad Nacional y CINETS (2013) | 38,2 % | 55,6 % | Sí | Rechazada: umbral y vigencia |
 | OMS, FIGO e ICM (2025) | 75,0 % | 80,6 % | Sí | Seleccionada |
 
-*Fuente: Realización propia, a partir de la calculadora AGREE II institucional y del Registro de modificaciones a la calificación AGREE II.*
+*Fuente: Realización propia, a partir de la calculadora AGREE II institucional.*

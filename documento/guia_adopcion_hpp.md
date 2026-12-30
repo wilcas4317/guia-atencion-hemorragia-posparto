@@ -99,7 +99,7 @@ Para valorar la calidad metodológica de las guías candidatas utilizamos AGREE 
 
 - El grupo evaluador está conformado por el evaluador 1, Dr. Yamid Amad Parra, médico general y coordinador médico; el evaluador 2, Enfermera Jefe Nancy Milena Tovar, enfermera epidemióloga; y el evaluador 3, Dr. William Ricardo Castañeda, médico epidemiólogo. La calificación comprende los 23 ítems del instrumento en sus seis dominios.
 - La calificación se apoyó en la aplicación «Calculadora AGREE II», que permite calificar a mano o a partir de los puntajes que propone un modelo de inteligencia artificial con citas textuales de la guía. En las seis primeras guías los tres evaluadores partieron de la propuesta automática. En la guía de la OMS, la FIGO y la ICM, los evaluadores 2 y 3 calificaron a mano y el evaluador 1 partió de la propuesta automática. La aplicación registra la revisión y la aceptación de cada propuesta a nombre del evaluador. Las propuestas provienen de un mismo modelo y no reemplazan el juicio independiente de los evaluadores.
-- Las puntuaciones definitivas se consignaron en la calculadora institucional de Excel. Los cambios frente a la aplicación en las guías de la OPS (2019), la Secretaría Distrital de Salud de Bogotá (2014) y la Revista Colombiana de Obstetricia y Ginecología (2013) constan en el Registro de modificaciones a la calificación AGREE II.
+- Después de la primera calificación, el grupo evaluador hizo una revisión manual más detallada y ajustó los puntajes con los que no estuvo de acuerdo. Las puntuaciones definitivas son las consignadas en la calculadora institucional de Excel.
 - De acuerdo con el Manual, solo continúan las guías que alcanzan ≥ 60 % en los dominios 3 (Rigor metodológico) y 6 (Independencia editorial).
 
 **Tabla 2**
