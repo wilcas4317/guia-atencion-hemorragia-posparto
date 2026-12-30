@@ -1,7 +1,7 @@
 # Adopción de GPC de hemorragia posparto: estado del proceso
 
 Hospital Regional Valle de Tenza E.S.E. Corte: 30 de diciembre de 2026.
-Documento de trabajo. Apartado 1 redactado, pendiente de aprobación.
+Documento de trabajo. Apartado 1 aprobado. Apartado 2 redactado, pendiente de aprobación.
 
 ## Decisiones confirmadas
 
@@ -50,7 +50,7 @@ Umbral del manual: D3 y D6 iguales o superiores a 60 %. Ninguna de las seis guí
 
 ## Pendientes
 
-1. Aprobar el apartado 1 (`documento/guia_adopcion_hpp.md`).
+1. Aprobar el apartado 2 (`documento/guia_adopcion_hpp.md`).
 2. Calificar la hoja «GUIA 7» de la calculadora y firmar la calculadora.
    Justificar y firmar el registro de modificaciones de las guías 1, 5 y 6.
 3. Recursos por sede: ginecología, anestesia y quirófano 24 horas; hemocomponentes; bolsas calibradas; balón uterino; traje antichoque; uterotónicos y ácido tranexámico; tiempo de traslado.
