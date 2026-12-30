@@ -9,6 +9,7 @@ Documento de trabajo. Borrador completo (apartados 1 a 10) redactado, pendiente 
 - Modalidad: adopción, no adaptación. Se incluyen las 51 recomendaciones de la guía, sin excluir ni modificar ninguna.
 - Sedes: principal y centros de salud adscritos.
 - Anexos: la prevención se presenta en una tabla (Tabla 3); las figuras 1 a 3 se limitan al diagnóstico y al tratamiento.
+- Oxitocina: el hospital aplica el esquema de la Resolución 3280 de 2018 para prevenir y para tratar (Tabla 11). El texto de las recomendaciones no cambia; se agrega una nota de implementación.
 - Herramientas de apoyo, ajenas a la guía adoptada: grados de choque (Tabla 8), índice de choque (Figura 4) y escala obstétrica de alerta temprana (Tablas 9 y 10). Las tablas se tomaron de la Resolución 3280 de 2018, anexos 5 y 6.
 - Guía elegida por el grupo: *Consolidated guidelines for the prevention, diagnosis and treatment of postpartum haemorrhage* (OMS, FIGO e ICM, 2025). Es la única que alcanzó el umbral AGREE II.
 
@@ -51,7 +52,7 @@ Umbral del manual: D3 y D6 iguales o superiores a 60 %. Solo lo alcanza la guía
 
 ## Pendientes
 
-1. Definir con obstetricia y farmacia el esquema institucional de oxitocina, misoprostol y ergometrina frente a la Resolución 3280 de 2018 (Tabla 11).
+1. Definir el esquema de misoprostol y de ergometrina frente a la Resolución 3280 de 2018 (Tabla 11), y qué hacer si una mujer con hemorragia ya recibe la infusión de oxitocina de la cesárea.
 2. Indicar qué hay en Garagoa y en Guateque, a quién se escala, y cuál es el protocolo de remisión y su responsable.
 3. Calculadora AGREE II: firma de los evaluadores (manual, p. 10) y justificación por ítem (p. 11). La recomendación global de la guía 4 no tiene consenso (un «Sí» y dos «No se adopta»).
 4. Pantallazos de las búsquedas en una presentación, como pide el manual (p. 6).

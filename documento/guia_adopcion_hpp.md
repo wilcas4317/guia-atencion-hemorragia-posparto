@@ -155,7 +155,7 @@ El Grupo de Implementación de la Guía (GIG) se integra así:
 
 ## 6. ADOPCIÓN DE RECOMENDACIONES
 
-Se decide adoptar las recomendaciones de la guía de la OMS, la FIGO y la ICM (<https://iris.who.int/handle/10665/382923>); a continuación, se citan las recomendaciones adoptadas del documento mencionado, teniendo como fin favorecer disposición y brevedad del contenido para quien aborde esta guía. Por tratarse de una adopción, se incluyen las 51 recomendaciones de la guía, sin excluir ni modificar ninguna.
+Se decide adoptar las recomendaciones de la guía de la OMS, la FIGO y la ICM (<https://iris.who.int/handle/10665/382923>); a continuación, se citan las recomendaciones adoptadas del documento mencionado, teniendo como fin favorecer disposición y brevedad del contenido para quien aborde esta guía. Por tratarse de una adopción, se incluyen las 51 recomendaciones de la guía, sin excluir ni modificar ninguna. Cuando el hospital aplica un esquema fijado por la norma nacional, se indica debajo de la recomendación como «Implementación en el HRVT».
 
 Cada recomendación conserva el sentido, las dosis y las condiciones del original, y se identifica con su número en la guía (R), su categoría, su estado y su página. Bajo «Precisiones de la guía» se transcriben las observaciones del grupo desarrollador necesarias para aplicarla. La guía se publicó en inglés; la traducción al español es institucional. *Esta traducción no es obra de la Organización Mundial de la Salud (OMS). La OMS no se hace responsable del contenido ni de la exactitud de la traducción. La edición original en inglés será el texto auténtico y vinculante.* La traducción se distribuye bajo la misma licencia de la guía, CC BY-NC-SA 3.0 IGO.
 
@@ -203,6 +203,8 @@ Cada recomendación conserva el sentido, las dosis y las condiciones del origina
 - La oxitocina requiere transporte y almacenamiento refrigerados (2 °C a 8 °C) [p. 21].
 
 **6.1.8.** Cuando la mujer con parto vaginal ya tiene acceso intravenoso, se recomienda administrar 10 UI de oxitocina por vía intravenosa, diluidas y de forma lenta durante 1 a 2 minutos, en lugar de la administración intramuscular. (R8. Recomendada en contextos específicos. Editada) [p. 23]
+
+*Implementación en el HRVT:* se aplica el esquema de oxitocina de la Resolución 3280 de 2018. Parto vaginal: 10 UI IM o, si ya hay acceso venoso, 5 UI o 10 UI IV diluidas en 10 mL de cristaloides, en no menos de 3 minutos. Cesárea: bolo de 5 UI IV, seguido de una infusión de 30 UI en 500 mL de cristaloides durante 4 horas (MinSalud, 2018)† [pp. 285, 291] (ver Tabla 11).
 
 **6.1.9.** Entre los uterotónicos que no se recomiendan para prevenir la HPP están la ergometrina o metilergometrina, la combinación a dosis fija de oxitocina y ergometrina, y las prostaglandinas inyectables (R9. No recomendada. Actualizada) [p. 24]:
 
@@ -272,6 +274,8 @@ Cada recomendación conserva el sentido, las dosis y las condiciones del origina
 - Es la primera línea incluso si la mujer ya la recibió como profilaxis [p. 42].
 - La dosis inicial habitual es de 10 UI IV, preferiblemente diluida y administrada en bolo lento de 1 a 2 minutos, o diluida en un volumen pequeño de cristaloides e infundida en 5 a 10 minutos. Debe evitarse la inyección intravenosa rápida [p. 42].
 - Puede requerirse una infusión de mantenimiento de 10 a 20 UI diluidas en cristaloides durante las 4 horas siguientes, ajustada según la respuesta uterina y la condición clínica [p. 42].
+
+*Implementación en el HRVT:* se aplica el esquema de la Resolución 3280 de 2018: 5 UI IV lenta, mientras se inicia una infusión de 30 UI en 500 mL de cristaloides para pasar en 4 horas (MinSalud, 2018)† [p. 292] (ver Tabla 11).
 
 **6.3.2.** Si no se dispone de oxitocina intravenosa, o si el sangrado no responde a la oxitocina, se recomienda el uso de ergometrina intravenosa, la combinación a dosis fija de oxitocina y ergometrina, o una prostaglandina (incluido el misoprostol sublingual, 800 μg). (R25. Recomendada. Revalidada) [p. 43]
 
@@ -450,7 +454,7 @@ La Tabla 3 resume la prevención; las Figuras 1 a 3, el diagnóstico y el tratam
 | **Control prenatal** | Hierro y ácido fólico semanales | Vía oral: 120 mg de hierro elemental y 2800 μg de ácido fólico, si el hierro diario no es aceptable por sus efectos secundarios, y en poblaciones con prevalencia de anemia en gestantes menor de 20 %. | 6.1.3 |
 | **Control prenatal** | Hierro intravenoso | Anemia ferropénica confirmada, desde el segundo trimestre, si el hierro oral no puede usarse o no se tolera, o si debe corregirse rápido. Vigilar anafilaxia durante la infusión y al menos 30 minutos después. | 6.1.4 |
 | **Trabajo de parto** | Reducir el trauma perineal | Masaje perineal, compresas tibias o protección manual del periné, según la preferencia de la mujer. | 6.1.5 |
-| **Después del nacimiento** | Un solo uterotónico, en el primer minuto | De elección: oxitocina, 10 UI IM o IV. Parto vaginal con acceso venoso: IV, diluida, en 1 a 2 minutos. Cesárea: considerar dividirla entre un bolo IV pequeño y una infusión. No inyectar rápido. | 6.1.7, 6.1.8, 6.1.10 |
+| **Después del nacimiento** | Un solo uterotónico, en el primer minuto | De elección, oxitocina. Parto vaginal: 10 UI IM o, si ya hay acceso venoso, 5 UI o 10 UI IV en 10 mL, en no menos de 3 minutos. Cesárea: 5 UI IV, seguidas de 30 UI en 500 mL durante 4 horas. No inyectar rápido. | 6.1.7, 6.1.8, 6.1.10 |
 | **Después del nacimiento** | Si no se garantiza la cadena de frío | Carbetocina termoestable, 100 μg IM o IV. Si no hay: misoprostol, 400 μg o 600 μg vía oral. | 6.1.7, 6.1.11 |
 | **Después del nacimiento** | Si no hay personal calificado | Misoprostol, 400 μg o 600 μg vía oral, por agentes comunitarios entrenados; o entrega prenatal para autoadministración, solo con vigilancia y evaluación. | 6.1.12, 6.1.13 |
 | **Después del nacimiento** | Pinzamiento tardío del cordón | Entre 1 y 3 minutos, también en la cesárea. Antes de 1 minuto, solo si hay asfixia y el recién nacido debe trasladarse de inmediato para reanimación. | 6.1.19 |
@@ -460,7 +464,7 @@ La Tabla 3 resume la prevención; las Figuras 1 a 3, el diagnóstico y el tratam
 | **No recomendado para prevenir** | Ácido tranexámico | Ni en el parto vaginal ni en la cesárea. Se usa en el tratamiento (ver 6.3.4). | 6.1.14, 6.1.15 |
 | **No recomendado para prevenir** | Masaje uterino sostenido | En mujeres que recibieron oxitocina profiláctica. | 6.1.20 |
 
-*Nota.* Resumen de los numerales 6.1.1 a 6.1.20, donde están el texto completo y la página de la guía. Elaboración propia a partir de OMS, FIGO e ICM (2025).
+*Nota.* Resumen de los numerales 6.1.1 a 6.1.20. Elaboración propia a partir de OMS, FIGO e ICM (2025); esquema de oxitocina, de MinSalud (2018)† [pp. 285, 291].
 
 **Figura 1**
 
@@ -476,7 +480,7 @@ La Tabla 3 resume la prevención; las Figuras 1 a 3, el diagnóstico y el tratam
 
 ![](algoritmo_2_primera_respuesta.png){width=16cm}
 
-*Nota.* Elaboración propia a partir de OMS, FIGO e ICM (2025). Los numerales remiten al apartado 6; las dosis completas están en la Tabla 5. Las 4 T son tono, trauma, tejido y trombina (ver apartado 4). La denominación «código rojo» es la de MinSalud (2018)† [p. 291]. Convenciones: óvalo azul, inicio y fin; rombo, decisión; verde, paso operativo; ámbar, acción alterna; rojo, ruta crítica.
+*Nota.* Elaboración propia a partir de OMS, FIGO e ICM (2025). Los numerales remiten al apartado 6; las dosis completas están en la Tabla 5. Las 4 T son tono, trauma, tejido y trombina (ver apartado 4). El esquema de oxitocina y el nombre «código rojo» son los de MinSalud (2018)† [pp. 291-292]. Convenciones: óvalo azul, inicio y fin; rombo, decisión; verde, paso operativo; ámbar, acción alterna; rojo, ruta crítica.
 
 **Figura 3**
 
@@ -503,13 +507,13 @@ La Tabla 3 resume la prevención; las Figuras 1 a 3, el diagnóstico y el tratam
 
 | Medicamento | Uso | Dosis y administración | Página |
 | --- | --- | --- | --- |
-| Oxitocina | Primera línea | 10 UI IV diluidas, en bolo lento de 1 a 2 minutos o en infusión de 5 a 10 minutos. Mantenimiento, si se requiere: 10 a 20 UI en cristaloides durante 4 horas, según respuesta. Evitar la inyección IV rápida. | 42 |
+| Oxitocina | Primera línea | 5 UI IV lenta, mientras se inicia una infusión de 30 UI en 500 mL de cristaloides para pasar en 4 horas (MinSalud, 2018)† [p. 292]. Evitar la inyección IV rápida. | 42 |
 | Ácido tranexámico | Primera línea; iniciar en las 3 horas siguientes al nacimiento | 1 g IV en 10 minutos. Segunda dosis de 1 g si el sangrado continúa a los 30 minutos o reaparece en las 24 horas siguientes al final de la primera. Evitar si hay una contraindicación clara, como un evento tromboembólico en el embarazo. | 44, 45 |
 | Misoprostol | Segunda línea | 800 μg vía sublingual. Administrarlo al mismo tiempo que la oxitocina no aporta beneficio adicional. | 43 |
 | Ergometrina, sola o combinada con oxitocina | Segunda línea | Ergometrina: vía IV. La guía no especifica la dosis de tratamiento (ver Tabla 11). Evitar con placenta retenida. Contraindicada en hipertensión (MinSalud, 2018)† [p. 293]. | 24, 43, 47 |
 | Amoxicilina y ácido clavulánico | Profilaxis en la extracción manual de la placenta | 1 g/200 mg IV, dosis única. Alternativas: ampicilina o cefalosporina de primera generación. | 48 |
 
-*Nota.* Las dosis de prevención están en la Tabla 3. Tomado de OMS, FIGO e ICM (2025); traducción institucional.
+*Nota.* Las dosis de prevención están en la Tabla 3. Tomado de OMS, FIGO e ICM (2025), con traducción institucional, salvo la dosis de oxitocina, que es la definida por el hospital (ver Tabla 11).
 
 **Tabla 6**
 
@@ -610,18 +614,18 @@ Estas herramientas se agregan a la guía adoptada. Provienen de la normativa col
 
 *Diferencias entre la guía adoptada y la Resolución 3280 de 2018*
 
-| Tema | Guía adoptada | Resolución 3280 de 2018 |
-| --- | --- | --- |
-| Umbral diagnóstico | ≥ 300 mL con un signo hemodinámico anormal, o ≥ 500 mL (ver 6.2.2) | > 500 mL, o sangrado persistente o abundante con inestabilidad hemodinámica [p. 291] |
-| Oxitocina para prevenir, parto vaginal con acceso venoso | 10 UI IV diluidas, en 1 a 2 minutos (ver 6.1.8) | 5 UI o 10 UI IV diluidas, en no menos de 3 minutos [pp. 285, 291] |
-| Oxitocina para prevenir, cesárea | 10 UI; considerar dividirla entre un bolo pequeño y una infusión (ver 6.1.7) | Bolo de 5 UI, seguido de 30 UI en 500 mL durante 4 horas [p. 291] |
-| Misoprostol para prevenir | 400 μg o 600 μg vía oral (ver 6.1.7) | 600 μg vía sublingual [pp. 285, 291] |
-| Oxitocina para tratar | 10 UI IV; mantenimiento de 10 a 20 UI en 4 horas (ver 6.3.1) | 5 UI IV lenta, con infusión de 30 UI en 500 mL durante 4 horas [p. 292] |
-| Ergometrina para tratar | Vía IV, sin dosis definida (ver 6.3.2) | 0,2 mg IM; una dosis adicional a los 20 minutos. Contraindicada en hipertensión [p. 293] |
+| Tema | Guía adoptada | Resolución 3280 de 2018 | Esquema del hospital |
+| --- | --- | --- | --- |
+| Umbral diagnóstico | ≥ 300 mL con un signo hemodinámico anormal, o ≥ 500 mL (ver 6.2.2) | > 500 mL, o sangrado con inestabilidad [p. 291] | Guía adoptada (más temprana) |
+| Oxitocina preventiva, parto vaginal con acceso IV | 10 UI IV diluidas, en 1 a 2 minutos (ver 6.1.8) | 5 UI o 10 UI IV diluidas, en no menos de 3 minutos [pp. 285, 291] | Resolución 3280 |
+| Oxitocina preventiva, cesárea | 10 UI; considerar dividirla entre un bolo pequeño y una infusión (ver 6.1.7) | Bolo de 5 UI, seguido de 30 UI en 500 mL durante 4 horas [p. 291] | Resolución 3280 |
+| Misoprostol preventivo | 400 μg o 600 μg vía oral (ver 6.1.7) | 600 μg vía sublingual [pp. 285, 291] | [Pendiente] |
+| Oxitocina para tratar | 10 UI IV; mantenimiento de 10 a 20 UI en 4 horas (ver 6.3.1) | 5 UI IV lenta, con infusión de 30 UI en 500 mL durante 4 horas [p. 292] | Resolución 3280 |
+| Ergometrina para tratar | Vía IV, sin dosis definida (ver 6.3.2) | 0,2 mg IM; una dosis adicional a los 20 minutos. Contraindicada en hipertensión [p. 293] | [Pendiente] |
 
 *Nota.* Elaboración propia a partir de OMS, FIGO e ICM (2025) y MinSalud (2018)†.
 
-**Utilidad.** La resolución es de obligatorio cumplimiento (MinSalud, 2018)† [p. 2] y la guía adoptada es más reciente. El cuadro muestra dónde difieren, para que el personal no encuentre dos esquemas sin saber cuál aplicar. **Esquema institucional y fundamento:** [Pendiente: definir con obstetricia y farmacia].
+**Utilidad.** La resolución es de obligatorio cumplimiento (MinSalud, 2018)† [p. 2] y la guía adoptada es más reciente. El personal aplica la columna «Esquema del hospital». Para la oxitocina se eligió el de la resolución por su carácter obligatorio y porque la guía adoptada reconoce que la evidencia no permite preferir una pauta sobre otra [pp. 20, 23, 42]. [Pendiente: conducta si la mujer con hemorragia ya recibe la infusión de la cesárea].
 
 ## 9. RESOLUCIÓN Y APROBACIÓN
 

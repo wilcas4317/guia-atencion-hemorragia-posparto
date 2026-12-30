@@ -11,7 +11,7 @@ digraph primera_respuesta {
       <TR><TD COLSPAN="5" COLOR="#C55A11" BGCOLOR="#FBE4D5"><B>Activar el protocolo (código rojo), avisar al profesional de mayor experiencia<BR/>e iniciar las cinco intervenciones a la vez, en los primeros 15 minutos</B> (ver 6.3.6 y 6.5.1)</TD></TR>
       <TR>
         <TD WIDTH="112" COLOR="#70AD47" BGCOLOR="#E2EFDA"><B>Masaje uterino</B><BR/>Hasta que el<BR/>útero se contraiga<BR/>o cese el sangrado<BR/>(ver 6.3.3)</TD>
-        <TD WIDTH="112" COLOR="#70AD47" BGCOLOR="#E2EFDA"><B>Oxitocina</B><BR/>10 UI IV, diluidas,<BR/>en 1 a 2 minutos;<BR/>no inyectar rápido<BR/>(ver 6.3.1). Si no<BR/>hay: ver 6.3.2</TD>
+        <TD WIDTH="112" COLOR="#70AD47" BGCOLOR="#E2EFDA"><B>Oxitocina</B><BR/>5 UI IV lenta, más<BR/>infusión de 30 UI en<BR/>500 mL en 4 horas<BR/>(ver Tabla 11). Si no<BR/>hay: ver 6.3.2</TD>
         <TD WIDTH="122" COLOR="#70AD47" BGCOLOR="#E2EFDA"><B>Ácido tranexámico</B><BR/>1 g IV en 10 minutos;<BR/>iniciar en las primeras<BR/>3 horas después<BR/>del nacimiento<BR/>(ver 6.3.4)</TD>
         <TD WIDTH="96" COLOR="#70AD47" BGCOLOR="#E2EFDA"><B>Líquidos IV</B><BR/>Cristaloides<BR/>isotónicos, sin<BR/>sobrecarga<BR/>(ver 6.3.5)</TD>
         <TD WIDTH="106" COLOR="#70AD47" BGCOLOR="#E2EFDA"><B>Examen</B><BR/>Vagina, periné,<BR/>cérvix, útero,<BR/>placenta y<BR/>membranas<BR/>(ver 6.3.6)</TD>
@@ -34,7 +34,7 @@ digraph primera_respuesta {
       </TR>
     </TABLE>>];
   d1 [pos="3.6,-5.95!", shape=diamond, fillcolor="#DEEAF6", color="#5B9BD5", margin="0.01,0.01", label="¿Cede el\nsangrado?\n(ver 6.3.6)"];
-  vigilar [pos="6.6,-5.95!", shape=box, fillcolor="#E2EFDA", color="#70AD47", label=<<B>Vigilar</B> sangrado, tono y<BR/>signos vitales. Si se requiere,<BR/>oxitocina de mantenimiento:<BR/>10 a 20 UI IV en 4 horas<BR/>(ver 6.3.1)>];
+  vigilar [pos="6.6,-5.95!", shape=box, fillcolor="#E2EFDA", color="#70AD47", label=<<B>Vigilar</B> sangrado, tono y<BR/>signos vitales, y completar<BR/>la infusión de oxitocina<BR/>(ver 6.3.1 y Tabla 11)>];
   d2 [pos="6.6,-7.32!", shape=diamond, fillcolor="#DEEAF6", color="#5B9BD5", margin="0.01,0.01", label="¿Reaparece\nel sangrado?\n(ver 6.3.4)"];
   fin1 [pos="6.6,-8.42!", shape=oval, margin="0.04,0.01", fillcolor="#1F4E79", fontcolor="white", color="#1F4E79", label="Cuidado de soporte\n(ver 6.4)"];
   fin2 [pos="3.6,-7.32!", shape=oval, margin="0.04,0.01", fillcolor="#1F4E79", fontcolor="white", color="#1F4E79", label="Continúa o reaparece:\nFigura 3"];
