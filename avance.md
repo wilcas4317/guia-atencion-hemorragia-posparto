@@ -51,12 +51,12 @@ Umbral del manual: D3 y D6 iguales o superiores a 60 %. Solo lo alcanza la guía
 
 ## Pendientes
 
-1. Revisar el borrador completo (`documento/Guia_Adopcion_Hemorragia_posparto.docx`). Los campos por diligenciar están resaltados en amarillo.
-2. Firmar la calculadora AGREE II.
-3. Recursos por sede, para la implementación: ginecología, anestesia y quirófano 24 horas; hemocomponentes; bolsas calibradas; balón uterino; traje antichoque; uterotónicos y ácido tranexámico; tiempo de traslado.
-4. Recomendación global de la guía 4 sin consenso (un «Sí» y dos «No se adopta»).
-5. Diferencias entre la guía adoptada y la Resolución 3280 de 2018 (umbral diagnóstico y dosis de oxitocina y misoprostol): decidir si se documentan en un anexo.
-6. Código del documento; quién revisa y quién aprueba, con cargos y fechas.
+1. Definir con obstetricia y farmacia el esquema institucional de oxitocina, misoprostol y ergometrina frente a la Resolución 3280 de 2018 (Tabla 11).
+2. Indicar qué hay en Garagoa y en Guateque, a quién se escala, y cuál es el protocolo de remisión y su responsable.
+3. Calculadora AGREE II: firma de los evaluadores (manual, p. 10) y justificación por ítem (p. 11). La recomendación global de la guía 4 no tiene consenso (un «Sí» y dos «No se adopta»).
+4. Pantallazos de las búsquedas en una presentación, como pide el manual (p. 6).
+5. Código del documento; quién revisa y quién aprueba, con cargos y fechas.
+6. Revisión final del documento (`documento/Guia_Adopcion_Hemorragia_posparto.docx`). Los campos por diligenciar están resaltados en amarillo.
 
 ## Archivos
 

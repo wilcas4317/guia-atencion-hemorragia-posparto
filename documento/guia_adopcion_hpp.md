@@ -55,7 +55,7 @@ Durante décadas la HPP se definió por una pérdida de 500 mL o más. La guía 
 
 **Colombia.** La razón de mortalidad materna en los primeros 42 días descendió hasta 45,6 por cada 100 000 nacidos vivos en 2024. En contraste, la razón de morbilidad materna extrema aumentó de 22,9 por cada 1000 nacidos vivos en 2015 a 72,6 en 2024 (Ministerio de Salud y Protección Social, 2025)† [pp. 25-26], año en el que se notificaron 33 181 casos [p. 15]. Con corte a la semana epidemiológica 22 de 2025, la hemorragia obstétrica era la principal causa directa de muerte materna, con 21,3 % de los casos (Instituto Nacional de Salud [INS], 2025)†.
 
-**Boyacá.** Con corte a la semana epidemiológica 40 de 2026, el departamento acumulaba 654 casos de morbilidad materna extrema en residentes, con una razón preliminar de 84,5 por cada 1000 nacidos vivos [p. 20]. La hemorragia obstétrica fue la segunda causa, con 237 casos (36,2 %) y una razón de 30,2 por cada 1000 nacidos vivos, después de los trastornos hipertensivos, con 303 (46,3 %); el boletín advierte que es la causa que más ha aumentado con el paso de las semanas [p. 22]. En el mismo periodo se registraron dos muertes maternas, con una razón preliminar de 25,7 por cada 100 000 nacidos vivos [p. 18] (Secretaría de Salud de Boyacá, 2026)†.
+**Boyacá.** Con corte a la semana epidemiológica 40 de 2026, el departamento acumulaba 654 casos de morbilidad materna extrema en residentes [p. 20]. La hemorragia obstétrica fue la segunda causa, con 237 casos (36,2 %), después de los trastornos hipertensivos, con 303 (46,3 %); el boletín señala un aumento considerable de la hemorragia con el paso de las semanas [p. 22]. En el mismo periodo se registraron dos muertes maternas [p. 18]. No se citan las razones por nacidos vivos, porque el propio boletín las considera atípicamente elevadas y recomienda centrar el análisis en el peso relativo de las causas [p. 21] (Secretaría de Salud de Boyacá, 2026)†.
 
 **Tunja.** En el mismo corte, las tres instituciones identificadas con sede en Tunja notificaron 358 casos, cerca de la mitad de los 709 informados por las instituciones del departamento. En ellas la hemorragia obstétrica fue la primera causa, con 153 casos (42,7 %), frente a 131 de trastornos hipertensivos (36,6 %) (Secretaría de Salud de Boyacá, 2026)† [p. 22]. Estas cifras corresponden al lugar de notificación y no al de residencia, de modo que incluyen mujeres remitidas desde otros municipios.
 
@@ -91,7 +91,7 @@ De acuerdo con el procedimiento institucional para adopción e implementación d
 
 *Fuente: Realización propia.*
 
-Una vez hecha una selección inicial y aprobada la tamización primaria se procede a aplicar la herramienta de tamización secundaria descrita en nuestro manual institucional para adopción e implementación de guías de práctica clínica (Tabla 2. Herramienta de tamización secundaria de GPC) a cada guía mencionada en la tabla anterior. Las siete guías continuaron a la valoración metodológica con AGREE II.
+Una vez hecha una selección inicial y aprobada la tamización primaria se procede a aplicar la herramienta de tamización secundaria descrita en nuestro manual institucional para adopción e implementación de guías de práctica clínica (Tabla 2 del manual, Herramienta de tamización secundaria de GPC) a cada guía mencionada en la tabla anterior. Las siete guías continuaron a la valoración metodológica con AGREE II. Las de 2013 y 2014 superaban los diez años que admite el manual, por lo que no eran elegibles para adopción y sirvieron como comparación. Las de la FIGO y de la SFMU, SFAR y CNGOF cubren solo parte del tema; se incluyeron porque el manual recomienda conservar los documentos dudosos en la tamización primaria (Hospital Regional Valle de Tenza E.S.E., 2025) [pp. 6, 8].
 
 ### 5.3 Evaluación metodológica por AGREE II y aplicabilidad al contexto
 
@@ -99,7 +99,7 @@ Para valorar la calidad metodológica de las guías candidatas utilizamos AGREE 
 
 - El grupo evaluador está conformado por el evaluador 1, Dr. Yamid Amad Parra, médico general y coordinador médico; el evaluador 2, Enfermera Jefe Nancy Milena Tovar, enfermera epidemióloga; y el evaluador 3, Dr. William Ricardo Castañeda, médico epidemiólogo. La calificación comprende los 23 ítems del instrumento en sus seis dominios.
 - La calificación se apoyó en la aplicación «Calculadora AGREE II», que permite calificar a mano o a partir de los puntajes que propone un modelo de inteligencia artificial con citas textuales de la guía. En las seis primeras guías los tres evaluadores partieron de la propuesta automática. En la guía de la OMS, la FIGO y la ICM, los evaluadores 2 y 3 calificaron a mano y el evaluador 1 partió de la propuesta automática. La aplicación registra la revisión y la aceptación de cada propuesta a nombre del evaluador. Las propuestas provienen de un mismo modelo y no reemplazan el juicio independiente de los evaluadores.
-- Después de la primera calificación, el grupo evaluador hizo una revisión manual más detallada y ajustó los puntajes con los que no estuvo de acuerdo. Las puntuaciones definitivas son las consignadas en la calculadora institucional de Excel.
+- Después de la primera calificación, el grupo evaluador hizo una revisión manual más detallada y ajustó los puntajes con los que no estuvo de acuerdo. Las puntuaciones definitivas son las consignadas en la calculadora institucional de Excel, que conserva el puntaje de cada evaluador en cada ítem.
 - De acuerdo con el Manual, solo continúan las guías que alcanzan ≥ 60 % en los dominios 3 (Rigor metodológico) y 6 (Independencia editorial).
 
 **Tabla 2**
@@ -112,7 +112,7 @@ Para valorar la calidad metodológica de las guías candidatas utilizamos AGREE 
 | FIGO (2025) | 10,4 % | 0,0 % | No | Rechazada: umbral y alcance |
 | SOGC (2022) | 29,9 % | 22,2 % | Sí | Rechazada: umbral |
 | SFMU, SFAR y CNGOF (2022) | 41,0 % | 38,9 % | No | Rechazada: umbral y alcance |
-| Secretaría Distrital de Salud de Bogotá (2014) | 9,7 % | 2,8 % | Sí | Rechazada: umbral |
+| Secretaría Distrital de Salud de Bogotá (2014) | 9,7 % | 2,8 % | Sí | Rechazada: umbral y vigencia |
 | Universidad Nacional y CINETS (2013) | 38,2 % | 55,6 % | Sí | Rechazada: umbral y vigencia |
 | OMS, FIGO e ICM (2025) | 75,0 % | 80,6 % | Sí | Seleccionada |
 
@@ -289,8 +289,8 @@ Cada recomendación conserva el sentido, las dosis y las condiciones del origina
 
 *Precisiones de la guía:*
 
-- Dosis fija de 1 g IV (100 mg/mL) a 1 mL por minuto, es decir, en 10 minutos. Se administra una segunda dosis de 1 g IV si el sangrado continúa después de 30 minutos o si reaparece en las 24 horas siguientes a la primera dosis [p. 44].
-- El GDG no respalda su uso más de 3 horas después del nacimiento [p. 45].
+- Dosis fija de 1 g IV (100 mg/mL) a 1 mL por minuto, es decir, en 10 minutos. Se administra una segunda dosis de 1 g IV si el sangrado continúa después de 30 minutos o si reaparece en las 24 horas siguientes a la finalización de la primera dosis [p. 44].
+- La ventana de 3 horas se cuenta desde el nacimiento y limita el inicio del tratamiento, no la segunda dosis [p. 44]. El GDG no respalda iniciarlo después de ese plazo [p. 45].
 - Debe usarse en todos los casos de HPP, sin importar la causa, y evitarse en mujeres con una contraindicación clara a la terapia antifibrinolítica, como un evento tromboembólico conocido durante el embarazo [p. 45].
 
 **6.3.5.** Se recomiendan los cristaloides isotónicos en lugar de los coloides para la reanimación con líquidos intravenosos de mujeres con HPP. (R28. Recomendada. Editada) [p. 45]
@@ -468,7 +468,7 @@ La Tabla 3 resume la prevención; las Figuras 1 a 3, el diagnóstico y el tratam
 
 ![](algoritmo_1_diagnostico.png){width=16cm}
 
-*Nota.* Elaboración propia a partir de OMS, FIGO e ICM (2025). Los numerales remiten al apartado 6. Índice de choque: pulso dividido por la presión sistólica (ver Figura 4). Los criterios son los mismos en la cesárea; allí la anestesia puede alterar los signos, pero la mayor pérdida de sangre no debe considerarse normal (ver 6.2.2). Convenciones: óvalo azul, inicio y fin; rombo, decisión; verde, paso operativo; rojo, ruta crítica.
+*Nota.* Elaboración propia a partir de OMS, FIGO e ICM (2025). Los numerales remiten al apartado 6. La respuesta urgente ante choque o sangrado oculto proviene de MinSalud (2018)† [p. 291]. Índice de choque: pulso dividido por la presión sistólica (ver Figura 4). Los criterios son los mismos en la cesárea; allí la anestesia puede alterar los signos, pero la mayor pérdida de sangre no debe considerarse normal (ver 6.2.2). Convenciones: óvalo azul, inicio y fin; rombo, decisión; verde, paso operativo; rojo, ruta crítica.
 
 **Figura 2**
 
@@ -476,7 +476,7 @@ La Tabla 3 resume la prevención; las Figuras 1 a 3, el diagnóstico y el tratam
 
 ![](algoritmo_2_primera_respuesta.png){width=16cm}
 
-*Nota.* Elaboración propia a partir de OMS, FIGO e ICM (2025). Los numerales remiten al apartado 6; las dosis completas están en la Tabla 5. Las 4 T son tono, trauma, tejido y trombina (ver apartado 4). Convenciones: óvalo azul, inicio y fin; rombo, decisión; verde, paso operativo; ámbar, acción alterna; rojo, ruta crítica.
+*Nota.* Elaboración propia a partir de OMS, FIGO e ICM (2025). Los numerales remiten al apartado 6; las dosis completas están en la Tabla 5. Las 4 T son tono, trauma, tejido y trombina (ver apartado 4). La denominación «código rojo» es la de MinSalud (2018)† [p. 291]. Convenciones: óvalo azul, inicio y fin; rombo, decisión; verde, paso operativo; ámbar, acción alterna; rojo, ruta crítica.
 
 **Figura 3**
 
@@ -484,7 +484,7 @@ La Tabla 3 resume la prevención; las Figuras 1 a 3, el diagnóstico y el tratam
 
 ![](algoritmo_3_refractaria.png){width=16cm}
 
-*Nota.* Elaboración propia a partir de OMS, FIGO e ICM (2025). Los numerales remiten al apartado 6. No se recomienda el empaquetamiento uterino con gasa (ver 6.3.14). La embolización de la arteria uterina es una opción donde haya radiología intervencionista permanente (ver 6.3.15). Convenciones: óvalo azul, inicio y fin; rombo, decisión; ámbar, acción alterna; rojo, ruta crítica.
+*Nota.* Elaboración propia a partir de OMS, FIGO e ICM (2025). Los numerales remiten al apartado 6. La contraindicación de la ergometrina en hipertensión proviene de MinSalud (2018)† [p. 293]. No se recomienda el empaquetamiento uterino con gasa (ver 6.3.14). La embolización de la arteria uterina es una opción donde haya radiología intervencionista permanente (ver 6.3.15). Convenciones: óvalo azul, inicio y fin; rombo, decisión; ámbar, acción alterna; rojo, ruta crítica.
 
 **Tabla 4**
 
@@ -504,9 +504,9 @@ La Tabla 3 resume la prevención; las Figuras 1 a 3, el diagnóstico y el tratam
 | Medicamento | Uso | Dosis y administración | Página |
 | --- | --- | --- | --- |
 | Oxitocina | Primera línea | 10 UI IV diluidas, en bolo lento de 1 a 2 minutos o en infusión de 5 a 10 minutos. Mantenimiento, si se requiere: 10 a 20 UI en cristaloides durante 4 horas, según respuesta. Evitar la inyección IV rápida. | 42 |
-| Ácido tranexámico | Primera línea, en las 3 horas siguientes al nacimiento | 1 g IV en 10 minutos. Segunda dosis de 1 g si el sangrado continúa a los 30 minutos o reaparece en 24 horas. Evitar si hay una contraindicación clara, como un evento tromboembólico en el embarazo. | 44, 45 |
+| Ácido tranexámico | Primera línea; iniciar en las 3 horas siguientes al nacimiento | 1 g IV en 10 minutos. Segunda dosis de 1 g si el sangrado continúa a los 30 minutos o reaparece en las 24 horas siguientes al final de la primera. Evitar si hay una contraindicación clara, como un evento tromboembólico en el embarazo. | 44, 45 |
 | Misoprostol | Segunda línea | 800 μg vía sublingual. Administrarlo al mismo tiempo que la oxitocina no aporta beneficio adicional. | 43 |
-| Ergometrina, sola o combinada con oxitocina | Segunda línea | Ergometrina: vía IV. La guía no especifica la dosis de tratamiento. Evitar con placenta retenida. Aumenta el riesgo de hipertensión. | 24, 43, 47 |
+| Ergometrina, sola o combinada con oxitocina | Segunda línea | Ergometrina: vía IV. La guía no especifica la dosis de tratamiento (ver Tabla 11). Evitar con placenta retenida. Contraindicada en hipertensión (MinSalud, 2018)† [p. 293]. | 24, 43, 47 |
 | Amoxicilina y ácido clavulánico | Profilaxis en la extracción manual de la placenta | 1 g/200 mg IV, dosis única. Alternativas: ampicilina o cefalosporina de primera generación. | 48 |
 
 *Nota.* Las dosis de prevención están en la Tabla 3. Tomado de OMS, FIGO e ICM (2025); traducción institucional.
@@ -540,7 +540,7 @@ La Tabla 3 resume la prevención; las Figuras 1 a 3, el diagnóstico y el tratam
 | Resultado | Proporción de mujeres que dieron a luz en la institución y presentaron HPP grave (≥ 1000 mL) |
 | Resultado | Proporción de mujeres con HPP grave que murieron |
 
-*Nota.* Tomado de OMS, FIGO e ICM (2025) [p. 69]; traducción institucional.
+*Nota.* Tomado de OMS, FIGO e ICM (2025) [p. 69]; traducción institucional. En la auditoría del hospital se registrará por separado el indicador mínimo del paquete (uterotónico y ácido tranexámico) y el cumplimiento de sus cinco intervenciones.
 
 **Herramientas para valorar la gravedad**
 
@@ -557,7 +557,7 @@ Estas herramientas se agregan a la guía adoptada. Provienen de la normativa col
 | Moderado | 26 a 35 % (1500 a 2000 mL) | Agitada | Palidez, frialdad y sudoración | 101 a 120 | 70 a 79 | Usualmente requerida |
 | Severo | > 35 % (> 2000 mL) | Letárgica o inconsciente | Palidez, frialdad, sudoración y llenado capilar > 3 segundos | > 120 | < 70 | Transfusión masiva probable |
 
-*Nota.* Pérdida estimada para una mujer de 50 a 70 kg. Tomado de Ministerio de Salud y Protección Social [MinSalud] (2018)† [p. 339]; la pérdida del grado severo, de OPS (2019) [p. HPP-4].
+*Nota.* Pérdida estimada para una mujer de 50 a 70 kg. Tomado de MinSalud (2018)† [p. 339]; la pérdida del grado severo, de OPS (2019) [p. HPP-4].
 
 **Utilidad.** Permite estimar en segundos cuánta sangre se ha perdido y qué tan grave está la mujer. El grado lo define el parámetro más alterado, y cualquier grado obliga a activar el código rojo obstétrico (MinSalud, 2018)† [p. 291]. El sensorio y la perfusión se valoran primero, porque el pulso y la presión se alteran tarde en la mujer embarazada (MinSalud y Colciencias, 2013)† [pp. 494-495]. En el choque compensado los signos vitales son normales aunque se hayan perdido hasta 1000 mL; por eso el tratamiento no debe esperar a la hipotensión.
 
@@ -569,7 +569,7 @@ Estas herramientas se agregan a la guía adoptada. Provienen de la normativa col
 
 *Nota.* Elaboración propia. Umbrales: 0,7 a 0,9 y mayor de 0,9, Escobar et al. (2022)†; mayor de 1, la guía adoptada (ver 6.2.2); 1,7 o más, El Ayadi et al. (2016)† y Kuhrt et al. (2025)†.
 
-**Utilidad.** Ante una pérdida de sangre, el pulso sube antes de que caiga la presión sistólica; por eso el índice alerta más temprano que la presión sola (Escobar et al., 2022)† [sección 5.1]. Con los rangos de la Tabla 8, un índice de 1 separa el choque compensado del leve, y uno de 1,7, el moderado del severo (cálculo propio). Un índice normal no descarta la hemorragia: el umbral de 1 identifica a cerca de la mitad de las mujeres con desenlaces graves (Gallos et al., 2025)† [Tabla 1], y es menos confiable en la cesárea (Mizutani et al., 2024)† y en la hipertensión (Kuhrt et al., 2025)†.
+**Utilidad.** Ante una pérdida de sangre, el pulso sube antes de que caiga la presión sistólica; por eso el índice alerta más temprano que la presión sola (Escobar et al., 2022)† [sección 5.1]. No reemplaza el grado de choque, que lo define el parámetro más alterado (Tabla 8). Un índice normal no descarta la hemorragia: el umbral de 1 identifica a cerca de la mitad de las mujeres con desenlaces graves (Gallos et al., 2025)† [Tabla 1], y es menos confiable en la cesárea (Mizutani et al., 2024)† y en la hipertensión (Kuhrt et al., 2025)†.
 
 **Tabla 9**
 
@@ -596,13 +596,32 @@ Estas herramientas se agregan a la guía adoptada. Provienen de la normativa col
 | Puntaje total | Vigilancia | A quién llamar |
 | --- | --- | --- |
 | 0 | De rutina | Sin llamado adicional |
-| 1 a 3 | Mínimo cada 4 horas | Enfermera a cargo |
-| 4 o 5, o 3 puntos en un solo parámetro | Mínimo cada hora | Urgente: equipo médico a cargo y personal con competencias en enfermedad aguda |
+| 1 a 3, sin ningún parámetro en 3 | Mínimo cada 4 horas | Enfermera a cargo |
+| 4 o 5, o un solo parámetro en 3 | Mínimo cada hora | Urgente: equipo médico a cargo y personal con competencias en enfermedad aguda |
 | 6 o más | Monitoreo continuo de signos vitales | Emergente: equipo con competencias en cuidado crítico |
 
-*Nota.* En las 2 primeras horas del posparto los signos se toman cada 15 minutos, sin importar el puntaje [p. 287]. Tomado de MinSalud (2018)† [p. 338].
+*Nota.* Prevalece la respuesta de mayor intensidad. En las 2 primeras horas del posparto los signos se toman como mínimo cada 15 minutos [p. 287]; con 6 puntos o más, el monitoreo es continuo. Tomado de MinSalud (2018)† [p. 338].
 
 **Utilidad.** Traduce el puntaje en una conducta, cada cuánto vigilar y a quién llamar, para que la respuesta no dependa de la experiencia de quien toma los signos. En mujeres colombianas en cuidado intensivo, la escala predijo la muerte materna con un área bajo la curva de 0,84 (Paternina-Caicedo et al., 2017)†. Sin embargo, la evidencia que respalda estas escalas es metodológicamente débil (Chester-Jones et al., 2025)†: apoya el juicio clínico, no lo sustituye.
+
+**Concordancia con la norma nacional**
+
+**Tabla 11**
+
+*Diferencias entre la guía adoptada y la Resolución 3280 de 2018*
+
+| Tema | Guía adoptada | Resolución 3280 de 2018 |
+| --- | --- | --- |
+| Umbral diagnóstico | ≥ 300 mL con un signo hemodinámico anormal, o ≥ 500 mL (ver 6.2.2) | > 500 mL, o sangrado persistente o abundante con inestabilidad hemodinámica [p. 291] |
+| Oxitocina para prevenir, parto vaginal con acceso venoso | 10 UI IV diluidas, en 1 a 2 minutos (ver 6.1.8) | 5 UI o 10 UI IV diluidas, en no menos de 3 minutos [pp. 285, 291] |
+| Oxitocina para prevenir, cesárea | 10 UI; considerar dividirla entre un bolo pequeño y una infusión (ver 6.1.7) | Bolo de 5 UI, seguido de 30 UI en 500 mL durante 4 horas [p. 291] |
+| Misoprostol para prevenir | 400 μg o 600 μg vía oral (ver 6.1.7) | 600 μg vía sublingual [pp. 285, 291] |
+| Oxitocina para tratar | 10 UI IV; mantenimiento de 10 a 20 UI en 4 horas (ver 6.3.1) | 5 UI IV lenta, con infusión de 30 UI en 500 mL durante 4 horas [p. 292] |
+| Ergometrina para tratar | Vía IV, sin dosis definida (ver 6.3.2) | 0,2 mg IM; una dosis adicional a los 20 minutos. Contraindicada en hipertensión [p. 293] |
+
+*Nota.* Elaboración propia a partir de OMS, FIGO e ICM (2025) y MinSalud (2018)†.
+
+**Utilidad.** La resolución es de obligatorio cumplimiento (MinSalud, 2018)† [p. 2] y la guía adoptada es más reciente. El cuadro muestra dónde difieren, para que el personal no encuentre dos esquemas sin saber cuál aplicar. **Esquema institucional y fundamento:** [Pendiente: definir con obstetricia y farmacia].
 
 ## 9. RESOLUCIÓN Y APROBACIÓN
 
@@ -616,4 +635,4 @@ Estas herramientas se agregan a la guía adoptada. Provienen de la normativa col
 
 | Versión | Descripción del cambio | Fecha aprobación | Quién aprobó |
 | --- | --- | --- | --- |
-| 0 | Creación | [Pendiente] | [Pendiente] |
+| 01 | Creación | [Pendiente] | [Pendiente] |

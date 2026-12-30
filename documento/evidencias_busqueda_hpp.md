@@ -33,10 +33,10 @@
 | SFMU, SFAR y CNGOF (2022) | Sí, fuera del servicio de maternidad | Sí | Continúa |
 | Secretaría Distrital de Salud de Bogotá (2014) | Sí | Sí | Continúa |
 | Universidad Nacional y CINETS (2013) | Sí | Sí | Continúa |
-| OMS (2012; versión en español, 2014) | Sí | Sí | Excluida: más de 10 años y reemplazada por la guía de 2025, que integra sus recomendaciones vigentes |
+| OMS (2012; versión en español, 2014) | Sí | Sí | Excluida: reemplazada por la guía de 2025, que integra sus recomendaciones vigentes |
 | OMS, FIGO e ICM (2025) | Sí | Sí | Continúa |
 
-*Fuente: Realización propia.*
+*Nota.* Las guías de 2013 y 2014 superaban los diez años que admite el manual; no eran elegibles para adopción y sirvieron como comparación. Fuente: Realización propia.
 
 ## 3. TAMIZACIÓN SECUNDARIA
 
@@ -62,7 +62,7 @@
 | FIGO (2025) | 10,4 % | 0,0 % | No | Rechazada: umbral y alcance |
 | SOGC (2022) | 29,9 % | 22,2 % | Sí | Rechazada: umbral |
 | SFMU, SFAR y CNGOF (2022) | 41,0 % | 38,9 % | No | Rechazada: umbral y alcance |
-| Secretaría Distrital de Salud de Bogotá (2014) | 9,7 % | 2,8 % | Sí | Rechazada: umbral |
+| Secretaría Distrital de Salud de Bogotá (2014) | 9,7 % | 2,8 % | Sí | Rechazada: umbral y vigencia |
 | Universidad Nacional y CINETS (2013) | 38,2 % | 55,6 % | Sí | Rechazada: umbral y vigencia |
 | OMS, FIGO e ICM (2025) | 75,0 % | 80,6 % | Sí | Seleccionada |
 
