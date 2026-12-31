@@ -10,7 +10,7 @@ digraph refractaria {
     <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="4" CELLPADDING="6">
       <TR><TD COLSPAN="3" COLOR="#C55A11" BGCOLOR="#FBE4D5"><B>Escalar de inmediato: llamar al profesional de mayor experiencia<BR/>y preparar a la vez cirugía, hemocomponentes y remisión</B> (ver 6.3.6 y 6.5.2)</TD></TR>
       <TR>
-        <TD COLOR="#BF9000" BGCOLOR="#FFF2CC"><B>Medicamentos</B><BR/>Uterotónico de segunda línea:<BR/>ergometrina IV, oxitocina-ergometrina<BR/>o misoprostol 800 μg sublingual.<BR/><B>No usar ergometrina si hay<BR/>hipertensión o placenta retenida.</B><BR/>Segunda dosis de ácido tranexámico,<BR/>1 g IV, si el sangrado sigue a los 30<BR/>minutos o reaparece en 24 horas<BR/>(ver 6.3.2, 6.3.4, 6.3.7 y Tabla 5)</TD>
+        <TD COLOR="#BF9000" BGCOLOR="#FFF2CC"><B>Medicamentos</B><BR/>Ergometrina (metilergonovina) 0,2 mg<BR/>IM; repetir una vez a los 20 minutos.<BR/><B>No usarla en hipertensión ni con<BR/>placenta retenida.</B> Si no puede usarse:<BR/>misoprostol 800 μg sublingual.<BR/>Segunda dosis de ácido tranexámico,<BR/>1 g IV, si el sangrado sigue a los 30<BR/>minutos o reaparece en 24 horas<BR/>(ver 6.3.2, 6.3.4, 6.3.7 y Tabla 5)</TD>
         <TD COLOR="#BF9000" BGCOLOR="#FFF2CC"><B>Hemocomponentes</B><BR/>Decidir por el cuadro clínico, no solo<BR/>por la hemoglobina, sobre todo si la<BR/>pérdida es ≥ 1000 mL, continúa y los<BR/>signos vitales son inestables<BR/>(ver 6.3.18 y Tabla 6)</TD>
         <TD COLOR="#BF9000" BGCOLOR="#FFF2CC"><B>Medidas temporales</B><BR/>Traje antichoque no neumático.<BR/>En atonía tras parto vaginal:<BR/>compresión uterina bimanual o<BR/>compresión aórtica externa<BR/>(ver 6.3.10 a 6.3.12)</TD>
       </TR>
@@ -40,7 +40,7 @@ digraph refractaria {
   d2 -> cirugia [xlabel="No   "];
   balon -> d3;
   d3 -> cirugia [xlabel="No"];
-  d3 -> g1 [xlabel="   Sí", dir=none];
+  d3 -> g1 [xlabel="Sí   ", dir=none];
   g1 -> g2 [dir=none];
   g2 -> soporte2;
   cirugia -> soporte2;
